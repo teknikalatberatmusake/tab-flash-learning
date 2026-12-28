@@ -1,47 +1,25 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="id">
 <head>
 <meta charset="utf-8">
-<title>Quick Drop</title>
-
-<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
-
-<style>
-body{
-    margin:0;
-    background:#f4f4f4;
-    font-family:Arial,sans-serif;
-    text-align:center;
-}
-
-.header{
-    background:#005baa;
-    color:white;
-    padding:15px;
-}
-
-.viewer{
-    margin-top:20px;
-}
-</style>
-
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quick Drop Valve — Referensi HTVL</title>
+<link rel="stylesheet" href="htvl-control-valve-player.css">
+<script defer src="htvl-control-valve-player.js"></script>
 </head>
-
 <body>
-
-<div class="header">
-<h1>Quick Drop</h1>
-<p>Simulasi Sistem Alat Berat</p>
-</div>
-
-<div class="viewer">
-
-<embed
-src="Quick Drop.swf"
-width="1000"
-height="700">
-
-</div>
-
+<header class="toolbar" aria-label="Kontrol tampilan">
+  <h1 id="valve-title">Quick Drop Valve</h1>
+  <div class="actions">
+    <button id="reload" type="button" aria-label="Muat ulang animasi">↻ Ulang</button>
+    <button id="expand" type="button" aria-label="Buka layar penuh">⛶ Penuh</button>
+  </div>
+</header>
+<main id="area" aria-label="Penampang animasi referensi">
+  <div id="stage" data-file="Quick Drop">
+    <div id="status" role="status"><span class="message">Memuat animasi referensi…</span></div>
+    <noscript>Aktifkan JavaScript untuk menjalankan animasi.</noscript>
+  </div>
+</main>
 </body>
 </html>

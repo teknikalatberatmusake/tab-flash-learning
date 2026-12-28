@@ -1,69 +1,25 @@
 <!doctype html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Control Valve — Animasi Referensi HTVL</title>
-  <style>
-    *{box-sizing:border-box}
-    html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#101827;color:#f8fafc;font:14px system-ui,sans-serif}
-    main{display:grid;place-items:center;width:100%;height:100%;height:100dvh;padding:0;overflow:hidden}
-    #stage{position:relative;background:#fff;overflow:hidden;flex:none;aspect-ratio:var(--ratio,1.333333);width:min(100vw,calc(100vh * var(--ratio,1.333333)));width:min(100vw,calc(100dvh * var(--ratio,1.333333)));max-height:100%;}
-    #stage embed,#stage ruffle-embed,#stage ruffle-player{display:block;width:100%!important;height:100%!important;border:0;position:absolute;inset:0;}
-    #status{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:16px;color:#172033;background:#fff;z-index:2}
-    #status[hidden]{display:none}
-    #status a{color:#075985;font-weight:700;margin-top:10px}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Control Valve — Referensi HTVL</title>
+<link rel="stylesheet" href="htvl-control-valve-player.css">
+<script defer src="htvl-control-valve-player.js"></script>
 </head>
 <body>
-  <main aria-label="Penampang animasi referensi control valve">
-    <div id="stage"><div id="status" role="status">Memuat animasi referensi…</div></div>
-  </main>
-  <script>
-    // Allowed files only; no arbitrary URLs or paths accepted.
-    const files = new Map([
-      ['Main Relief Valve - Poppet Type', [640,480]],
-      ['Main Relief Valve - Piston Type', [640,480]],
-      ['Main Relief - Pilot Type', [640,480]],
-      ['Check Valve', [640,480]],
-      ['Suction Valve', [640,480]],
-      ['Quick Drop', [860,640]],
-      ['Demand Valve', [860,640]],
-      ['PILOT PRESSURE VALVE', [860,640]],
-      ['pressure control valve piston type', [550,400]],
-      ['PPC Travel PC', [860,640]],
-      ['Basic Circuit - Open Center System', [640,480]],
-      ['Basic Circuit - Closed Center System', [650,500]]
-    ]);
-    const query = new URLSearchParams(location.search).get('file') || 'Main Relief Valve - Poppet Type';
-    const stage = document.getElementById('stage');
-    const status = document.getElementById('status');
-    if (!files.has(query)) {
-      status.textContent = 'Animasi tidak terdaftar. Pilih jenis valve dari HTVL.';
-    } else {
-      const [width,height] = files.get(query);
-      stage.style.setProperty('--ratio', String(width / height));
-      document.title = query + ' — Referensi HTVL';
-      const filename = encodeURIComponent(query);
-      const showError = () => {
-        status.hidden = false;
-        status.replaceChildren(document.createTextNode('Player tidak dapat dimuat. Coba halaman referensi asli.'));
-        const a = document.createElement('a');
-        a.href = filename + '.html'; a.textContent = 'Buka referensi asli';
-        a.target = '_blank'; a.rel = 'noopener'; status.append(a);
-      };
-      window.RufflePlayer = window.RufflePlayer || {};
-      window.RufflePlayer.config = { scale: 'showAll', forceScale: true, autoplay: 'off', allowScriptAccess: false };
-      const embed = document.createElement('embed');
-      embed.src = filename + '.swf'; embed.type = 'application/x-shockwave-flash';
-      embed.setAttribute('width','100%'); embed.setAttribute('height','100%');
-      stage.appendChild(embed);
-      const script = document.createElement('script');
-      script.src = 'https://unpkg.com/@ruffle-rs/ruffle';
-      script.onload = () => { status.hidden = true; };
-      script.onerror = showError;
-      document.head.appendChild(script);
-    }
-  </script>
+<header class="toolbar" aria-label="Kontrol tampilan">
+  <h1 id="valve-title">Control Valve</h1>
+  <div class="actions">
+    <button id="reload" type="button" aria-label="Muat ulang animasi">↻ Ulang</button>
+    <button id="expand" type="button" aria-label="Buka layar penuh">⛶ Penuh</button>
+  </div>
+</header>
+<main id="area" aria-label="Penampang animasi referensi">
+  <div id="stage">
+    <div id="status" role="status"><span class="message">Memuat animasi referensi…</span></div>
+    <noscript>Aktifkan JavaScript untuk menjalankan animasi.</noscript>
+  </div>
+</main>
 </body>
 </html>
