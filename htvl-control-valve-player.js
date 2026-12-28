@@ -148,7 +148,13 @@
     }
   });
   window.RufflePlayer = window.RufflePlayer || {};
-  window.RufflePlayer.config = {scale:'showAll',forceScale:true,autoplay:'off',allowScriptAccess:false};
+  window.RufflePlayer.config = {
+    scale: 'showAll',
+    forceScale: true,
+    autoplay: embedded ? 'on' : 'off',
+    unmuteOverlay: embedded ? 'hidden' : 'visible',
+    allowScriptAccess: false
+  };
   const embed = document.createElement('embed');
   embed.src = encodeURIComponent(key) + '.swf';
   embed.type = 'application/x-shockwave-flash';
