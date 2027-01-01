@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<units id="00">
+			<mode name="SI Unit" />
+			<mode name="Metric Unit" />
+			<mode name="Imperial Unit" />
+	</units>
+	<units id="01">
+			<mode name="ＳＩ単位系" />
+			<mode name="メートル単位系" />
+			<mode name="インチ単位系" />
+	</units>
+	<units id="02">
+			<mode name="SI 单位" />
+			<mode name="公制 单位" />
+			<mode name="英制 单位" />
+	</units>
+	<units id="03">
+			<mode name="Unités SI" />
+			<mode name="Unités métriques" />
+			<mode name="Unités impériales" />
+	</units>
+	<units id="04">
+			<mode name="Unidad SI" />
+			<mode name="Unidad Métrico" />
+			<mode name="Unidad Imperial" />
+	</units>
+	<units id="05">
+			<mode name="Unidades SI" />
+			<mode name="Unidade Metricas" />
+			<mode name="Unidades Imperiais" />
+	</units>
+	<units id="06">
+			<mode name="Sistema Internazionale" />
+			<mode name="Sistema Metrico" />
+			<mode name="Sistema Inglese" />
+	</units>
+	<units id="07">
+			<mode name="SI-Einheit" />
+			<mode name="metrisch" />
+			<mode name="imperial" />
+	</units>
+	<units id="08">
+			<mode name="Система СИ" />
+			<mode name="Метрическая" />
+			<mode name="Дюймовая" />
+	</units>
+	<units id="09">
+			<mode name="SI Birim" />
+			<mode name="Metrik Birim" />
+			<mode name="İngiliz Birimi" />
+	</units>
+</input>

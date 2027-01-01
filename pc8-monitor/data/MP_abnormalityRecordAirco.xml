@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<abnormalityrecords id="00">
+			<record name="CAN Status" errors="1" status="  Abnormal" />
+			<record name="Setting" errors="" status="  Normal" />
+			<record name="Inner Sensor" errors="" status="  Normal" />
+			<record name="Outer Sensor" errors="" status="  None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="  Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="  Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="01">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="02">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="03">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="04">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="05">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="06">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="07">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="08">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+	<abnormalityrecords id="09">
+			<record name="CAN Status" errors="1" status="Abnormal" />
+			<record name="Setting" errors="" status="Normal" />
+			<record name="Inner Sensor" errors="" status="Normal" />
+			<record name="Outer Sensor" errors="" status="None" />
+			<record name="Ventilating Sensor" errors="44" status="E Abnormal" />
+			<record name="Sunlight Sensor" errors="" status="Normal" />
+			<record name="Ventilation" errors="47" status="E Abnormal" />
+			<record name="Air Mix" errors="70" status="E Abnormal" />
+			<record name="Refrigerant" errors="" status="Normal" />
+	</abnormalityrecords>
+</input>

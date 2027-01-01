@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<cylindercutout id="00" txtMonitoring="Monitoring" txtHold="Hold">
+			<item name="Engine Speed" value="1304 r/min" />
+			<item name="Inject Fueling Command" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="01" txtMonitoring="モニタリング" txtHold="ホールド">
+			<item name="エンジン回転数" value="1304 r/min" />
+			<item name="最終噴射量指令(量)" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="02" txtMonitoring="监控项目" txtHold="保持">
+			<item name="发动机转速" value="1304 r/min" />
+			<item name="最终喷油量指令" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="03" txtMonitoring="Monitoring" txtHold="Figer">
+			<item name="Régime moteur" value="1304 r/min" />
+			<item name="Commande d'injection" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="04" txtMonitoring="Monitorización" txtHold="Fijar">
+			<item name="Velocidad Máquina" value="1304 r/min" />
+			<item name="Comando inyección combustible" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="05" txtMonitoring="Monitorização" txtHold="Fixar">
+			<item name="Rotação do motor" value="1304 r/min" />
+			<item name="Comando de inj. de combustível" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="06" txtMonitoring="Monitoraggio" txtHold="Mantenere">
+			<item name="Giri motore" value="1304 r/min" />
+			<item name="Iniezione gasolio richiesta" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="07" txtMonitoring="Maschinendaten" txtHold="Wert halten">
+			<item name="Motordrehzahl" value="1304 r/min" />
+			<item name="Einspritzmenge" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="08" txtMonitoring="Мониторинг" txtHold="Удержание">
+			<item name="Обороты двигателя" value="1304 r/min" />
+			<item name="Команда начала впрыска" value="140.0 mg/st" />
+	</cylindercutout>
+	<cylindercutout id="09" txtMonitoring="Görüntüleme" txtHold="Tut">
+			<item name="Motor Devri" value="1304 r/min" />
+			<item name="Yakıt injeksiyon komutu" value="140.0 mg/st" />
+	</cylindercutout>
+</input>

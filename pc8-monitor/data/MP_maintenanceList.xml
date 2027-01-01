@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<maintenancelist id="00" description="Maintenance List" intervaltext="Interval" remaintext="Remain" resettitle="Maintenance Time Reset" resettext="Resetting Display results in Change Counter Increase." resetconfirm="Do you want to reset?" resetdone="Reset Done">
+			<maintenanceitem name="Engine Oil Change" />
+			<maintenanceitem name="Eng Oil Filter Change" />
+			<maintenanceitem name="Fuel Main Filter Change" />
+			<maintenanceitem name="Fuel Pre Filter Change" />
+			<maintenanceitem name="Hyd Oil Filter Change." />
+			<maintenanceitem name="H/Tank Breather Change" />
+			<maintenanceitem name="Damper Case Service" />
+			<maintenanceitem name="Final Drive Oil Change" />
+			<maintenanceitem name="S/Machinery Oil Change" />
+			<maintenanceitem name="Hydraulic Oil Change" />
+	</maintenancelist>
+	<maintenancelist id="01" description="メンテナンス一覧" intervaltext="交換間隔" remaintext="残り時間" resettitle="メンテナンス時間リセット" resettext="リセットをかけるとモニタ内の交換回数がカウントアップします。" resetconfirm="リセットしますか?" resetdone="リセットしました。">
+			<maintenanceitem name="エンジンオイル交換" />
+			<maintenanceitem name="エンジンオイルフィルタ交換" />
+			<maintenanceitem name="燃料メインフィルタ交換" />
+			<maintenanceitem name="燃料プレフィルタ交換" />
+			<maintenanceitem name="作動油フィルタ交換" />
+			<maintenanceitem name="作動油タンクブリーザ交換" />
+			<maintenanceitem name="ダンパケースオイル点検補充" />
+			<maintenanceitem name="ファイナルケースオイル交換" />
+			<maintenanceitem name="マシナリケースオイル交換" />
+			<maintenanceitem name="作動油交換" />
+	</maintenancelist>
+	<maintenancelist id="02" description="保养清单" intervaltext="保养周期" remaintext="剩余时间" resettitle="保养时间复位" resettext="如果选择复位，监控器内的保养次数将增加。" resetconfirm="要复位吗？" resetdone="已经复位。">
+			<maintenanceitem name="发动机油更换" />
+			<maintenanceitem name="机油滤芯更换" />
+			<maintenanceitem name="燃油滤芯（主）更换" />
+			<maintenanceitem name="燃油滤芯（副）更换" />
+			<maintenanceitem name="液压油滤芯更换" />
+			<maintenanceitem name="液压油箱通气装置滤芯更换" />
+			<maintenanceitem name="减震器油位检查补充" />
+			<maintenanceitem name="终传动油更换" />
+			<maintenanceitem name="回转机构油更换" />
+			<maintenanceitem name="液压油更换" />
+	</maintenancelist>
+	<maintenancelist id="03" description="Liste maintenance" intervaltext="Interval" remaintext="Reste" resettitle="Remise à zéro compteur" resettext="Le compteur sera incrémenté" resetconfirm="Remettre à zéro?" resetdone="Remis à zéro">
+			<maintenanceitem name="Intervalle chgt. huile moteur" />
+			<maintenanceitem name="Intervalle chgt filtr huil mot" />
+			<maintenanceitem name="Intervalle chgt filtre GO" />
+			<maintenanceitem name="Intervalle chgt préfiltre GO" />
+			<maintenanceitem name="Intervalle chgt filtr huil hyd" />
+			<maintenanceitem name="Intervalle chgt renifl res hyd" />
+			<maintenanceitem name="Damper Case Service" />
+			<maintenanceitem name="Commande finale" />
+			<maintenanceitem name="chgt huile mot orient" />
+			<maintenanceitem name="chgt huile hyd" />
+	</maintenancelist>
+	<maintenancelist id="04" description="Lista de mantenimiento" intervaltext="Interval" remaintext="Continúa" resettitle="Reinicio horas mantenimient " resettext="Resultado del Reinicio pantalla un incremento del contador" resetconfirm="Desea reiniciar?" resetdone="Reinicio Completado">
+			<maintenanceitem name="Cambio de aceite motor" />
+			<maintenanceitem name="Cambio de filtro aceite motor" />
+			<maintenanceitem name="Cambio Filtro (Ppal) Aceite " />
+			<maintenanceitem name="Cambio Filtro (Sub) Aceite " />
+			<maintenanceitem name="Cambio filtro aceit Hidraúlico" />
+			<maintenanceitem name="Cambio respiradero tanq/Hid " />
+			<maintenanceitem name="Revisión del amortiguador" />
+			<maintenanceitem name="Camio de aceite mandos finales" />
+			<maintenanceitem name="Cambio de aceite motor de giro" />
+			<maintenanceitem name="Cambio Aceite hidráulico" />
+	</maintenancelist>
+	<maintenancelist id="05" description="Lista de Manutenção" intervaltext="Intervalo" remaintext="Continua" resettitle="Zerar os int. de manutenção" resettext="Zerar tempo contador aumentará." resetconfirm="Quer zerar?" resetdone="Zeragem completa">
+			<maintenanceitem name="Mudança do óleo do motor" />
+			<maintenanceitem name="Mudança filtro óleo do motor" />
+			<maintenanceitem name="Mudança do filtro comb. (princ.)" />
+			<maintenanceitem name="Mudança do filtro comb. (sec.)" />
+			<maintenanceitem name="Mudança do óleo hidráulico" />
+			<maintenanceitem name="Mudança respiro tanque do hid." />
+			<maintenanceitem name="Cárter do amortecedor vibração" />
+			<maintenanceitem name="Mudança óleo trans. finais" />
+			<maintenanceitem name="Mudança óleo mecânismo rotação" />
+			<maintenanceitem name="Mudança óleo hidráulico" />
+	</maintenancelist>
+	<maintenancelist id="06" description="Tabella manutenzione" intervaltext="Interval" remaintext="Scadenza" resettitle="Reset intervallo manutenz." resettext="Reset intervallo manutenzione" resetconfirm="Vuoi resettare?" resetdone="Reset eseguito">
+			<maintenanceitem name="Int. Cambio olio motore" />
+			<maintenanceitem name="Int. Cambio filtro olio motore" />
+			<maintenanceitem name="Int. Cambio filtro carburante" />
+			<maintenanceitem name="Int. Cambio prefiltro carbur." />
+			<maintenanceitem name="Int. Cambio filtro olio idrau." />
+			<maintenanceitem name="Int. Cambio sfiato serb. Idr." />
+			<maintenanceitem name="Int. Cambio olio presa PTO" />
+			<maintenanceitem name="Int. Cambio olio ridut. finali" />
+			<maintenanceitem name="Int. Cambio olio ridut. Rotaz." />
+			<maintenanceitem name="Int. Cambio olio idraulico" />
+	</maintenancelist>
+	<maintenancelist id="07" description="Wartungspunkte" intervaltext="aendern" remaintext="halten" resettitle="Wartungsintervalle zuruecksetzen" resettext="Zuruecksetzen der Werte wird gespeichert!" resetconfirm="zuruecksetzen?" resetdone="zurueckgesetzt">
+			<maintenanceitem name="Motoroelwechsel" />
+			<maintenanceitem name="Motoroelfilter ersetzen" />
+			<maintenanceitem name="Kraftstofffilter1 ersetzen" />
+			<maintenanceitem name="Kraftstofffilter2 ersetzen" />
+			<maintenanceitem name="Hydraulikoelfilterwechsel" />
+			<maintenanceitem name="Hyd.Tankentluefter ers." />
+			<maintenanceitem name="PTO-Getriebeoelwechsel" />
+			<maintenanceitem name="Endantriebsoelwechsel" />
+			<maintenanceitem name="Schwenkgetriebeoelwechsel" />
+			<maintenanceitem name="Hydraulikoelwechsel" />
+	</maintenancelist>
+	<maintenancelist id="08" description="Таблица техобслуживания" intervaltext="Интервал" remaintext="Осталось" resettitle="Обнуление таймера ТО" resettext="Обнуление увеличит счетчик замен." resetconfirm="Обнулить счетчик?" resetdone="Счетчик обнулен">
+			<maintenanceitem name="Период замены масла двигателя" />
+			<maintenanceitem name="Период зам.масл.фильтра двиг." />
+			<maintenanceitem name="Период замены топл. фильтра" />
+			<maintenanceitem name="Период зам. доп. топл. фильтра" />
+			<maintenanceitem name="Период зам. фильтра раб. жидк." />
+			<maintenanceitem name="Период замены сапуна гидробака" />
+			<maintenanceitem name="Период обслуживания масла МОМ" />
+			<maintenanceitem name="Период зам. масла в кон.перед." />
+			<maintenanceitem name="Период зам. масла ред. повор." />
+			<maintenanceitem name="Период замены гидр. масла" />
+	</maintenancelist>
+	<maintenancelist id="09" description="Bakım Listesi" intervaltext="Aralık" remaintext="Kalan" resettitle="Bakım Zamanı Sıfırlama" resettext="Resetleme sonucunda bakım aralığını arttırmış olucaksınız." resetconfirm="Sıfırlamak istiyor musunuz?" resetdone="Sıfırlama yapıldı">
+			<maintenanceitem name="Motor Yağ Değişim Aralığı" />
+			<maintenanceitem name="Motor Yağ Filtresi Değişim Aralığı" />
+			<maintenanceitem name="Yakıt Filtresi(Ana) Değişim Aralığı" />
+			<maintenanceitem name="Yakıt Filtresi Değişim Aralığı" />
+			<maintenanceitem name="Hidrolik Yağ Filtresi Değişim Aralığı" />
+			<maintenanceitem name="Hidr.Tank Havalandırması Değişim Aralığı" />
+			<maintenanceitem name="Damper Gövdesi Bakım Aralığı" />
+			<maintenanceitem name="Cer Yağı Değişim Aralığı" />
+			<maintenanceitem name="Kule Şanzumanı Yağ Değişim Aralığı" />
+			<maintenanceitem name="Hidrolik Yağ Değişim Aralığı" />
+	</maintenancelist>
+</input>

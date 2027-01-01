@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="MODO AL ARRANCAR">
+		<pageParagraph><![CDATA[El “Modo de encendido” permite que el operador seleccione el modo de su   prefencia al arrancar. El valor prefijado es para retornar al último modo de trabajo existente antes de apagar la máquina.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Key on mode ">
+		<pageParagraph><![CDATA[The “Key-on mode” allows the selection of the working mode for operator preference at start up. <b>Default</b> is to return to "Last Work Mode at key off".]]></pageParagraph>
+	</page>
+</input>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<abnormalityrecords id="00" txtFirst="First" txtLast="Last">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Eng Oil Level Low" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Charge Voltage Low" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Air Cleaner Clogging" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Eng Water Level Low" />
+	</abnormalityrecords>
+	<abnormalityrecords id="01" txtFirst="First" txtLast="Last">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="ｴﾝｼﾞﾝ油量異常低下" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="充電電圧異常低下" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="ｴｱｸﾘ-ﾅ目詰まり" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="ﾗｼﾞｴﾀｰ水位異常低下" />
+	</abnormalityrecords>
+	<abnormalityrecords id="02" txtFirst="First" txtLast="Last">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="机油油位低" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="充电电压低" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="空滤堵塞" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="发动机水位低" />
+	</abnormalityrecords>
+	<abnormalityrecords id="03" txtFirst="Prem." txtLast="Dern.">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Niveau huile moteur bas" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Tension de charge basse" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Filtre à air colmaté" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Niveau bas liquide refroidissement moteur" />
+	</abnormalityrecords>
+	<abnormalityrecords id="04" txtFirst="Primer" txtLast="Ultimo">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Nivel aceite motor bajo" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Voltaje carga bajo" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Filtro aire atascado" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Nivel agua motor bajo" />
+	</abnormalityrecords>
+	<abnormalityrecords id="05" txtFirst="Primeiro" txtLast="Último">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Nível de óleo do motor baixo" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Carga da bateria baixa" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Filtro de ar do motor colmatado" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Nível água motor baixo" />
+	</abnormalityrecords>
+	<abnormalityrecords id="06" txtFirst="Primo" txtLast="Ultimo">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Basso livello olio motore" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Bassa carica alternatore (Volt)" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Intasamento filtro aria" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Basso livello liquido refrigerante motore" />
+	</abnormalityrecords>
+	<abnormalityrecords id="07" txtFirst="erster" txtLast="letzter">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Motoroelstand zu niedrig" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Ladespannung zu niedrig" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Luftfilter verstopft" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Kuehlmittelstand zu niedrig" />
+	</abnormalityrecords>
+	<abnormalityrecords id="08" txtFirst="Перв" txtLast="Послед">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Низкий уровень масла двигателя" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Низкое напряжение зарядки" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Зсгрязнение воздухоочистителя" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Низкий уровень охлаждающей жидкости" />
+	</abnormalityrecords>
+	<abnormalityrecords id="09" txtFirst="İlk" txtLast="Son">
+			<record date="01/04" code="B@BAZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Motor yağ seviyesi Düşük" />
+			<record date="02/04" code="AB00KE" counter="1" timeFirst="19h" timeLast="19h" current="" name="Şarj voltajı Düşük" />
+			<record date="03/04" code="AA10NX" counter="1" timeFirst="19h" timeLast="19h" current="" name="Hava filtresi Tıkalı" />
+			<record date="04/04" code="B@BCZK" counter="1" timeFirst="19h" timeLast="19h" current="" name="Motor su seviyesi düşük" />
+	</abnormalityrecords>
+</input>

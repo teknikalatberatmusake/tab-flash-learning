@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Almacenaje de Anormalidades- Eléctricas">
+		<pageParagraph><![CDATA[La información mostrada detalla los códigos de falla y el horómetro de la máquina cuando ocurrió la primera y ultima falla. Una “E” delante del código significa que la falla esta existente. Para borrar las fallas mientras mantiene 4 presionado, presione 1, luego 2, y luego 3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[El botón de Borrar se muestra ahora y presionando F6 CONFIRMADO borra cada falla individualmente seleccionada. Presionando el interruptor de borrado F2 causa que todas las fallas se borren excepto aquellas que tienen la letra “E” delante del código de falla,  porque como están ocurriendo en ese momento ellas simplemente reaparecen nuevamente.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Abnormality Record - Electrical">
+		<pageParagraph><![CDATA[The displayed information details the code of the fault and the machine <b>SMR</b> when the fault first occurred and last occurred. An <b>"E"</b> before the code means the fault is currently an <b>Existing Error</b>. To erase and reset - Hold 4 and touch 1,2,3.]]></pageParagraph>
+ 		<pageParagraph><![CDATA[The CLEAR button is now displayed and pressing the <b>F6 CONFIRM</b> erases the individually selected fault. Pressing the <b>F2</b> CLEAR switch causes all faults to reset except those that are current and have an <b>”E”</b> prefix to the fault code because they simply reappear immediately upon the reset.]]></pageParagraph>
+	</page>
+</input>

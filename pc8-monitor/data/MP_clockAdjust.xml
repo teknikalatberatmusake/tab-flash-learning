@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<clocksettings id="00" settings1="Time" settings2="12h/24h Mode" settings3="Daylight Saving Time" timemode1="24H" timemode2="12H" texton="ON" textoff="OFF" />
+	<clocksettings id="01" settings1="時刻設定" settings2="12/24表示モード" settings3="サマータイム" timemode1="24H" timemode2="12H" texton="ON" textoff="OFF" />
+	<clocksettings id="02" settings1="时间设定" settings2="12h/24h模式" settings3="夏时制" timemode1="24H" timemode2="12H" texton="开" textoff="关" />
+	<clocksettings id="03" settings1="Heure" settings2="Affichage 12h/24h" settings3="Heure d'été" timemode1="24H" timemode2="12H" texton="ON" textoff="OFF" />
+	<clocksettings id="04" settings1="Hora" settings2="12h/24h" settings3="Ahorro ilum" timemode1="24H" timemode2="12H" texton="ON" textoff="OFF" />
+	<clocksettings id="05" settings1="Hora" settings2="Modo 12h/24h" settings3="Actualizar p/ hora de Inver/Ver" timemode1="24H" timemode2="12H" texton="Ligar" textoff="Desligar" />
+	<clocksettings id="06" settings1="Ora" settings2="Modalità 12h/24h" settings3="Ora legale" timemode1="24H" timemode2="12H" texton="ON" textoff="OFF" />
+	<clocksettings id="07" settings1="Uhr" settings2="12h/24h Anzeige" settings3="Stromsparmodus" timemode1="24H" timemode2="12H" texton="ein" textoff="aus" />
+	<clocksettings id="08" settings1="Время" settings2="12ч/24чВид" settings3="Летнее время" timemode1="24H" timemode2="12H" texton="ВКЛ" textoff="ВЫКЛ" />
+	<clocksettings id="09" settings1="Zaman" settings2="12h/24h Modu" settings3="Yaz/Kış Uygulaması" timemode1="24H" timemode2="12H" texton="ACIK" textoff="KAPALI" />
+</input>

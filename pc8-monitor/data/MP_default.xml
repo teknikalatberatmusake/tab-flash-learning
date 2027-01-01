@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<default id="00">
+			<mode name="01 Key-on Mode" />
+			<mode name="02 Unit" />
+			<mode name="03 With/Without Attachment" />
+			<mode name="04 Attachment/Maintenance Password" />
+			<mode name="05 Camera" />
+			<mode name="06 ECO Display" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="01">
+			<mode name="01 キーオンでの作業モード" />
+			<mode name="02 単位選択" />
+			<mode name="03 アタッチメント有り／無し" />
+			<mode name="04 ｱﾀｯﾁﾒﾝﾄ/ﾒﾝﾃﾅﾝｽ ﾊﾟｽﾜｰﾄﾞ設定" />
+			<mode name="05 カメラ設定" />
+			<mode name="06 ＥＣＯ表示設定" />
+			<mode name="07 ブレーカ自動判定設定" />
+	</default>
+	<default id="02">
+			<mode name="01 开机模式" />
+			<mode name="02 单位选择" />
+			<mode name="03 有无附属装置" />
+			<mode name="04 附属装置/保养密码设定" />
+			<mode name="05 相机设定" />
+			<mode name="06 环保显示设定" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="03">
+			<mode name="01 Mode par défaut au démarrage" />
+			<mode name="02 Unités" />
+			<mode name="03 Avec/sans outil hydraulique" />
+			<mode name="04 Mot de passe maintenance/outil hyd" />
+			<mode name="05 Caméra" />
+			<mode name="06 Affichage ECO" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="04">
+			<mode name="01 Modo Arranque" />
+			<mode name="02 Unidad" />
+			<mode name="03 Con/Sin Implemento" />
+			<mode name="04 Contraseña Mantenimiento/Implem." />
+			<mode name="05 Camara" />
+			<mode name="06 Pantalla ECO" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="05">
+			<mode name="01 Key-on Mode" />
+			<mode name="02 Unidade" />
+			<mode name="03 Com/Sem Acessório" />
+			<mode name="04 Acessório/Palavra-passe manutenção" />
+			<mode name="05 Camara" />
+			<mode name="06 Visor ECO" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="06">
+			<mode name="01 Modalità all'avviamento" />
+			<mode name="02 Unità di misura" />
+			<mode name="03 Con/Senza accessori" />
+			<mode name="04 Password Accessori/Manutenzione" />
+			<mode name="05 Videocamera" />
+			<mode name="06 Display ECO" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="07">
+			<mode name="01 Betriebsart Zuendung ein" />
+			<mode name="02 Masseinheiten" />
+			<mode name="03 mit/ohne Zusatzkreis" />
+			<mode name="04 Zusatzkreis code" />
+			<mode name="05 Kamera" />
+			<mode name="06 Eco-Display" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="08">
+			<mode name="01 Режим по умолчанию" />
+			<mode name="02 Система измерения" />
+			<mode name="03 Доп. оборудование есть/нет" />
+			<mode name="04 Пароль на доп. оборуд. и сервис" />
+			<mode name="05 Камера" />
+			<mode name="06 ЭКО дисплей" />
+			<mode name="07 Breaker Detect" />
+	</default>
+	<default id="09">
+			<mode name="01 Kontak Anahtarı Açık-ON Modu" />
+			<mode name="02 Birim" />
+			<mode name="03 Ataşmanlı ve/veya Ataşmansız" />
+			<mode name="04 Ataşman / Bakım Parolası" />
+			<mode name="05 Kamera" />
+			<mode name="06 ECO görüntüsü" />
+			<mode name="07 Breaker Detect" />
+	</default>
+</input>

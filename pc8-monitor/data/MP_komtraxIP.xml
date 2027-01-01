@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<settings id="00" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="01" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="02" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="03" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="04" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="05" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="06" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="07" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="08" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+	<settings id="09" header="TH300" tel="TEL:" telValue="080-1020-7618" ip1="IP1:" ip2="IP2:" ip1a="10" ip1b="11" ip1c="130" ip1d="42" ip2a="192" ip2b="168" ip2c="13" ip2d="7" />
+</input>

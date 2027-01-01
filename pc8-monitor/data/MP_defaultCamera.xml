@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<cameras id="00" txtOff="OFF" txtOriginal="Original Image" txtReverse="Reverse Image">
+			<mode name="Camera 1" />
+			<mode name="Camera 2" />
+			<mode name="Camera 3" />
+	</cameras>
+	<cameras id="01" txtOff="OFF" txtOriginal="正像" txtReverse="逆像">
+			<mode name="カメラ 1" />
+			<mode name="カメラ 2" />
+			<mode name="カメラ 3" />
+	</cameras>
+	<cameras id="02" txtOff="OFF" txtOriginal="Original Image" txtReverse="其他">
+			<mode name="相机 1" />
+			<mode name="相机 2" />
+			<mode name="相机 3" />
+	</cameras>
+	<cameras id="03" txtOff="OFF" txtOriginal="Image original" txtReverse="Image inversée">
+			<mode name="Caméra 1" />
+			<mode name="Caméra 2" />
+			<mode name="Caméra 3" />
+	</cameras>
+	<cameras id="04" txtOff="OFF" txtOriginal="Imag. Normal" txtReverse="Imag inversa">
+			<mode name="Camara 1" />
+			<mode name="Camara 2" />
+			<mode name="Camara 3" />
+	</cameras>
+	<cameras id="05" txtOff="OFF" txtOriginal="Imagem original" txtReverse="Imagem inversa">
+			<mode name="Camera 1" />
+			<mode name="Camera 2" />
+			<mode name="Camera 3" />
+	</cameras>
+	<cameras id="06" txtOff="OFF" txtOriginal="Immagine originale" txtReverse="Immagine riflessa-invertita">
+			<mode name="Videocamera 1" />
+			<mode name="Videocamera 2" />
+			<mode name="Videocamera 3" />
+	</cameras>
+	<cameras id="07" txtOff="OFF" txtOriginal="Normalbild" txtReverse="Bild drehen">
+			<mode name="Kamera 1" />
+			<mode name="Kamera 2" />
+			<mode name="Kamera 3" />
+	</cameras>
+	<cameras id="08" txtOff="OFF" txtOriginal="Прямое изобр" txtReverse="Обратное изобр">
+			<mode name="Камера 1" />
+			<mode name="Камера 2" />
+			<mode name="Камера 3" />
+	</cameras>
+	<cameras id="09" txtOff="OFF" txtOriginal="Orijinal görüntü" txtReverse="Ters Görüntü">
+			<mode name="Kamera 1" />
+			<mode name="Kamera 2" />
+			<mode name="Kamera 3" />
+	</cameras>
+</input>

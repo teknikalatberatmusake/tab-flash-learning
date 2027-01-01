@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<attmodes id="00">
+			<mode name="Without Attachment" />
+			<mode name="With Attachment" />
+	</attmodes>
+	<attmodes id="01">
+			<mode name="無し" />
+			<mode name="有り" />
+	</attmodes>
+	<attmodes id="02">
+			<mode name="无" />
+			<mode name="有" />
+	</attmodes>
+	<attmodes id="03">
+			<mode name="sans outil hydraulique" />
+			<mode name="Avec outil hydraulique" />
+	</attmodes>
+	<attmodes id="04">
+			<mode name="Sin Implemento" />
+			<mode name="Con Implemento" />
+	</attmodes>
+	<attmodes id="05">
+			<mode name="Sem Acessório" />
+			<mode name="Com Acessório" />
+	</attmodes>
+	<attmodes id="06">
+			<mode name="Senza accessori" />
+			<mode name="Con accessori" />
+	</attmodes>
+	<attmodes id="07">
+			<mode name="ohne Zusatzkreis" />
+			<mode name="mit Zusatzkreis" />
+	</attmodes>
+	<attmodes id="08">
+			<mode name="Без доп.оборудвания" />
+			<mode name="С доп. оборудованием" />
+	</attmodes>
+	<attmodes id="09">
+			<mode name="Ataşmansız" />
+			<mode name="Ataşmanlı" />
+	</attmodes>
+</input>

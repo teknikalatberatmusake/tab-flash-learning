@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Valores Normados">
+		<pageParagraph><![CDATA[Cuando la pantalla de valores normados es seleccionada, esta permite al técnico de servicio cambiar algunos parámetros de inicialización de la maquina cada vez que se arranque.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Modo de arranque</LI><LI>02 Selección de unidades</LI><LI>03 Con / sin Aditamento</LI><LI>04 Aditamento/Contraseña de Mantenimiento</LI><LI>05 Regulación de Cámara</LI><LI>06 Pantalla Regulación ECO</LI><LI>07 Regulación automática del martillo</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[No visible (en el menú de valores Normados) existe una selección para restablecer todos los valores de los parámetros de fabrica. Para usar esto escriba “10” seguido de F6 CONFIRMAR.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Default">
+		<pageParagraph><![CDATA[When the default setup screen is selected it allows the service technician to change the settings that the machine will start up in every time it is switched on.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Key on mode</LI><LI>02 Unit selection </LI><LI>03 With / without attachment  </LI><LI>04 Attachment/Maintenance Password </LI><LI>05 Camera settings</LI><LI>06 ECO display settings</LI><LI>07 Breaker automatic judgment setting </LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Not visible (on Default Menu) is a selection to <B>restore all defaults</B> to original factory settings. To use this (from the Defaults menu) type <B>"10"</B> followed by <B>F6</B> CONFIRM.]]></pageParagraph>
+	</page>
+</input>

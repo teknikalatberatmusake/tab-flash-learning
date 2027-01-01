@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Reloj/Horometro">  
+		<pageParagraph><![CDATA[Presionando el interruptor hace que la pantalla cambie entre lectura de reloj o de horometro.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Clock/SMR">  
+		<pageParagraph><![CDATA[Pressing the switch toggles between the clock display and the service meter reading.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Travel speed selection button">
+		<pageParagraph><![CDATA[Pressing the speed mode button will toggle between the available speed modes in this order: Lo - Mi - Hi." ]]></pageParagraph>
+
+	</page>
+</input>

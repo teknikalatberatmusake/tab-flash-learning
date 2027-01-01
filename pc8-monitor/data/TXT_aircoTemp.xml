@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Interruptor de Temperatura">  
+		<pageParagraph><![CDATA[Incrementa o disminuye la regulación de temperatura de la cabina. Esta es la temperatura que el operador quiere que haya en la cabina y el sistema del aire acondicionado calienta y enfría la cabina en base a esto.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly .]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Temperature Switch">  
+		<pageParagraph><![CDATA[Increases or decreases the temperature setting for the cab. This is the temperature that the operator wants the cab to be and the air conditioning system heats and cools the cab accordingly.]]></pageParagraph>
+	</page>
+</input>

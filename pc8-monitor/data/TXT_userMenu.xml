@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="User Menu Button">  
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="User Menu Button"> 
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="User Menu Button"> 
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="User Menu Button"> 
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Botón del Menú del Usuario"> 
+		<pageParagraph><![CDATA[Presionando este botón mostrara el menú del usuario que permite al usuario ingresar sus preferencias para:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Regulaciones de Martillo / aditamento</LI><LI>Mensaje de Usuario</LI><LI>Ajuste de Pantalla</LI><LI>Ajuste de Reloj</LI><LI>Idioma</LI><LI>Ajuste del Modo de Economía</LI>]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="User Menu Button"> 
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="User Menu Button"> 
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="User Menu Button"> 
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="User Menu Button"> 
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="User Menu Button">  
+		<pageParagraph><![CDATA[Pressing this button will pop up the user menu which allows the user to set his preferences for:]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>Breaker/Attachment Settings</LI><LI>User Message</LI><LI>Screen Adjustment</LI><LI>Clock Adjustment</LI><LI>Language</LI><LI>Economy Mode Adjustment</LI>]]></pageParagraph>
+	</page>
+</input>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<abnormalityrecords id="00" txtFirst="First" txtLast="Last">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="GPS Antenna Open Circuit" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="Merge-divide Main Sol Open Circuit" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="Attachment Flow EPC Open Circuit" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="CAN Discon (Pump Con Detected)" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="CAN Discon (Monitor Detected)" />
+	</abnormalityrecords>
+	<abnormalityrecords id="01" txtFirst="First" txtLast="Last">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="GPSｱﾝﾃﾅ外れ(断線)" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="合分流ﾒｲﾝｿﾚﾉｲﾄﾞ断線" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="ATT流量絞りEPC断線" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="CAN断線(ﾎﾟﾝﾌﾟｺﾝ検出)" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="CAN断線(ﾓﾆﾀ検出)" />
+	</abnormalityrecords>
+	<abnormalityrecords id="02" txtFirst="First" txtLast="Last">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="GPS天线断线" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="合分流主电磁阀断路" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="ATT流量节流EPC断路" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="CAN断路（泵控制器）" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="CAN断路（监控器）" />
+	</abnormalityrecords>
+	<abnormalityrecords id="03" txtFirst="Prem." txtLast="Dern.">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="Circuit ouvert antenne GPS" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="Circuit ouvert solénoïde séparation-cumul" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="Circuit ouvert sol. EPC débit outil hyd" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="Déconnexion CAN (Contrôleur pompe détecté)" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="Déconnexion CAN (Moniteur détecté)" />
+	</abnormalityrecords>
+	<abnormalityrecords id="04" txtFirst="Primer" txtLast="Ultimo">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="Desconexion antena GPS" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="Desconexión solenoide divisor PPAL" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="Desconexion  EPC flujo Implemento" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="Desconexion CAN(controlador bombas)Bomba)" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="Desconexion CAN(Monitor)" />
+	</abnormalityrecords>
+	<abnormalityrecords id="05" txtFirst="Primeiro" txtLast="Último">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="Corte na antena GPS" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="Corte solenoide Fusão-Divisão" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="Corte EPC caudal do acessório" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="Corte no CAN (detectada ligação bomba)" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="Corte no CAN (Monitor detectado)" />
+	</abnormalityrecords>
+	<abnormalityrecords id="06" txtFirst="Primo" txtLast="Ultimo">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="D/C Antenna GPS" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="D/C Sol. Condivisione-Divisione" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="D/C Sol. EPC portata accessori" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="D/C Network controller pompa" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="D/C Network monitor" />
+	</abnormalityrecords>
+	<abnormalityrecords id="07" txtFirst="erster" txtLast="letzter">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="GPS Antenne Unterbrechung" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="Magnet M/T Unterbrechung" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="Service EPC Unterbrechung" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="CAN Bus Unterbrechung/ Controller" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="CAN Bus Unterbrechung/ Monitor" />
+	</abnormalityrecords>
+	<abnormalityrecords id="08" txtFirst="Перв" txtLast="Послед">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="GPS Разрыв цепи в антене" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="Разр. Эл.цепи сол. Соед.-разделит кл." />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="Разр.цепи кл.изм.потока,контур доп.оборуд." />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="Разрыв передачи данных насоса" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="CAN разрыв цепи передачи данных монитора" />
+	</abnormalityrecords>
+	<abnormalityrecords id="09" txtFirst="İlk" txtLast="Son">
+			<record date="01/05" code="D862KA" counter="3" timeFirst="0h" timeLast="1h" current="E" name="GPS antende açık devre" />
+			<record date="02/05" code="DXE5KA" counter="2" timeFirst="1h" timeLast="1h" current="E" name="Karışım-ayırıcı Ana Solenoidinde Temassızlık" />
+			<record date="03/05" code="DXE4KA" counter="1" timeFirst="1h" timeLast="1h" current="" name="Servis Akımı EPC Temassızlık" />
+			<record date="04/05" code="DA2RMC" counter="1" timeFirst="1h" timeLast="1h" current="" name="Pompa İletişim Anormalliği" />
+			<record date="05/05" code="DAFRMC" counter="1" timeFirst="0h" timeLast="0h" current="" name="Monitör İletişim Anormalliği" />
+	</abnormalityrecords>
+</input>

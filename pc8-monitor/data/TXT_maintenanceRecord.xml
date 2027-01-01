@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Almacenaje de Mantenimientos">
+		<pageParagraph><![CDATA[Esta pantalla muestra el historial de mantenimiento de la maquina. La frecuencia de cambio es él numero de veces que el servicio ha sido almacenado en el panel monitor. Las horas indican las horas transcurridas  desde que el servicio anterior fue reiniciado.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Maintenance Record">
+		<pageParagraph><![CDATA[This screen displays the maintenance history of the machine. The change <b>frequency</b> is the number of times the service has been recorded on the monitor panel. The <b>hours</b> indicate the hours elapsed since the previous service timer was reset.]]></pageParagraph>
+	</page>
+</input>

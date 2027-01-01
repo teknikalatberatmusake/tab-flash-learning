@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<workingmodes id="00" description="Working Mode" BreakerQ="Really set Breaker mode?" BreakerY="YES" BreakerN="NO" ATTN="No 2-Way Attachment">
+			<mode name="Power Mode" />
+			<mode name="Economy Mode" />
+			<mode name="Lifting Mode" />
+			<mode name="Breaker Mode" />
+			<mode name="Attachment Mode" />
+	</workingmodes>
+	<workingmodes id="01" description="'作業モード選択" BreakerQ="本当にブレーカモードにしますか？" BreakerY="はい" BreakerN="いいえ" ATTN="No 2-Way Attachment">
+			<mode name="'パワーモード" />
+			<mode name="エコノミーモード" />
+			<mode name="アームクレーン／微操作モード" />
+			<mode name="ブレーカモード" />
+			<mode name="アタッチメントモード" />
+	</workingmodes>	
+	<workingmodes id="02" description="'作业模式选择" BreakerQ="确实要设定破碎器模式吗？" BreakerY="是" BreakerN="否" ATTN="No 2-Way Attachment">
+			<mode name="快速模式" />
+			<mode name="经济模式" />
+			<mode name="斗杆吊装/微超作模式" />
+			<mode name="破碎器模式" />
+			<mode name="附属装置模式" />
+	</workingmodes>
+	<workingmodes id="03" description="Mode de travail" BreakerQ="Passer en mode marteau?" BreakerY="OUI" BreakerN="NON" ATTN="No 2-Way Attachment">
+			<mode name="Mode Puissance" />
+			<mode name="Mode Economie" />
+			<mode name="Levage" />
+			<mode name="Mode Marteau" />
+			<mode name="Mode Outil" />
+	</workingmodes>
+	<workingmodes id="04" description="Modo de operación" BreakerQ="Desea Seleccionar el modo martillo?" BreakerY="YES" BreakerN="NO" ATTN="No 2-Way Attachment">
+			<mode name="Modo Potencia" />
+			<mode name="Modo Economy" />
+			<mode name="Modo Carga" />
+			<mode name="Modo Martillo" />
+			<mode name="Modo Implemento" />
+	</workingmodes>
+	<workingmodes id="05" description="Modo de trabalho" BreakerQ="De certeza que quer alterar para modo de martelo?" BreakerY="Sim" BreakerN="Não" ATTN="No 2-Way Attachment">
+			<mode name="Modalità Potência" />
+			<mode name="Modalità Economia" />
+			<mode name="Modalità Elevação" />
+			<mode name="Modalità Martelo" />
+			<mode name="Modalità Acessório" />
+	</workingmodes>
+	<workingmodes id="06" description="Modalità di lavoro" BreakerQ="Impostare modalità B Impianto Martello?" BreakerY="SI" BreakerN="NO" ATTN="No 2-Way Attachment">
+			<mode name="Power" />
+			<mode name="Economy" />
+			<mode name="Sollevamento" />
+			<mode name="Impianto Martello" />
+			<mode name="Impianto Pinza" />
+	</workingmodes>
+	<workingmodes id="07" description="Betriebsart" BreakerQ="Hammerkreis einstellen?" BreakerY="ja" BreakerN="nein" ATTN="No 2-Way Attachment">
+			<mode name="Power" />
+			<mode name="Economy" />
+			<mode name="Lifting" />
+			<mode name="Hammer" />
+			<mode name="Zusatzkreis" />
+	</workingmodes>
+	<workingmodes id="08" description="Режим работы" BreakerQ="Установлен ли  режим гидромолота?" BreakerY="НЕТ" BreakerN="ДА" ATTN="No 2-Way Attachment">
+			<mode name="Мощный" />
+			<mode name="Экономичный" />
+			<mode name="Точный" />
+			<mode name="Крановый" />
+			<mode name="Гидромолот" />
+	</workingmodes>
+	<workingmodes id="09" description="Çalışma Modu" BreakerQ="Kırıcı Modu ayarını yapmak istiyor musunuz?" BreakerY="Evet" BreakerN="Hayır" ATTN="No 2-Way Attachment">
+			<mode name="Güc" />
+			<mode name="Ekonomi" />
+			<mode name="Kaldırma" />
+			<mode name="Kırıcı" />
+			<mode name="Ataşman" />
+	</workingmodes>
+</input>

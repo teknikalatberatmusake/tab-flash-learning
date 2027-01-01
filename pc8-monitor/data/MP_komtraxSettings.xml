@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<settings id="00">
+			<mode name="Terminal Status" />
+			<mode name="GPS & Communication" />
+			<mode name="Modem S/N" />
+	</settings>
+	<settings id="01">
+			<mode name="端末設定状態" />
+			<mode name="測位と通信の状態" />
+			<mode name="モデムＩＰアドレス" />
+	</settings>	
+	<settings id="02">
+			<mode name="终端设定状态" />
+			<mode name="定位与通信的状态" />
+			<mode name="调试解调器IP地址" />
+	</settings>	
+	<settings id="03">
+			<mode name="Etat terminal" />
+			<mode name="Etat communication et GPS" />
+			<mode name="Adresse IP" />
+	</settings>	
+	<settings id="04">
+			<mode name="Estado del Terminal" />
+			<mode name="GPS Y estado comunicación" />
+			<mode name="Dirección IP" />
+	</settings>	
+	<settings id="05">
+			<mode name="Condições do terminal" />
+			<mode name="Condições do GPS & Comunic." />
+			<mode name="Endereço IP" />
+	</settings>	
+	<settings id="06">
+			<mode name="Stato del terminale" />
+			<mode name="GPS / Stato comunicazione" />
+			<mode name="Indirizzo IP" />
+	</settings>	
+	<settings id="07">
+			<mode name="Terminal Status" />
+			<mode name="GPS & Communication" />
+			<mode name="IP-Adresse" />
+	</settings>	
+	<settings id="08">
+			<mode name="Состояние терминала" />
+			<mode name="GPS и состояние подключения." />
+			<mode name="IP адрес" />
+	</settings>
+	<settings id="09">
+			<mode name="Bağlantı Durumu" />
+			<mode name="GPS erişimi durumu" />
+			<mode name="IP Adresi" />
+	</settings>
+</input>

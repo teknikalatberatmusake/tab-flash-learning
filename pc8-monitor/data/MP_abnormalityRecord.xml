@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<workingmodes id="00">
+			<mode name="01 Mechanical Systems" />
+			<mode name="02 Electrical Systems" />
+			<mode name="03 Air-conditioning System" />
+	</workingmodes>
+	<workingmodes id="01">
+			<mode name="01 機械系故障履歴" />
+			<mode name="02 電気系故障履歴" />
+			<mode name="03 エアコン故障履歴" />
+	</workingmodes>
+	<workingmodes id="02">
+			<mode name="01 机械系统故障记录" />
+			<mode name="02 电气系统故障记录" />
+			<mode name="03 空调故障记录" />
+	</workingmodes>
+	<workingmodes id="03">
+			<mode name="01 Anomalie mécaniques" />
+			<mode name="02 Anomalie électriques" />
+			<mode name="03 Système air conditionné" />
+	</workingmodes>
+	<workingmodes id="04">
+			<mode name="01 Sistemas Mecáicos" />
+			<mode name="02 Sistemas electricos" />
+			<mode name="03 Sistema Aire Acondicionado" />
+	</workingmodes>
+	<workingmodes id="05">
+			<mode name="01 Sistemas mecânicos" />
+			<mode name="02 Sistemas electricos" />
+			<mode name="03 Sistema do Ar-condicionado" />
+	</workingmodes>
+	<workingmodes id="06">
+			<mode name="01 Sistema meccanico" />
+			<mode name="02 Sistema elettrico" />
+			<mode name="03 Sistema climatizzatore" />
+	</workingmodes>
+	<workingmodes id="07">
+			<mode name="01 mechanische Fehler" />
+			<mode name="02 elektrische Fehler" />
+			<mode name="03 Klimaanlage" />
+	</workingmodes>
+	<workingmodes id="08">
+			<mode name="01 Механическая система" />
+			<mode name="02 Электрическая система" />
+			<mode name="03 Неисправность кондиционера" />
+	</workingmodes>
+	<workingmodes id="09">
+			<mode name="01 Mekanik sistemler" />
+			<mode name="02 Elektriki sistemler" />
+			<mode name="03 Klima sistemi" />
+	</workingmodes>
+</input>

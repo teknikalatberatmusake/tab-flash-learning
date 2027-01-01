@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Pantalla de la Cámara"> 
+		<pageParagraph><![CDATA[Este botón muestra la imagen de video montada en la máquina. Esta imagen puede ser invertida para poder cumplir con las preferencias del operador.]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Presionando el botón “Camera M” se puede ver las señales de video tanto de la cámara 1 y cámara 2 juntas.</I>]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Camera Screen"> 
+		<pageParagraph><![CDATA[This button displays the video image of the camera set on the machine. This image can be reversed to meet operator preferences ]]></pageParagraph>
+		<pageParagraph><![CDATA[<I>Pressing the button "Camera M" displays the video signals of both camera 1 and camera 2 together.</I>]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Travel speed selection button">
+		<pageParagraph><![CDATA[Pressing the speed mode button will toggle between the available speed modes in this order: Lo - Mi - Hi." ]]></pageParagraph>
+
+	</page>
+</input>

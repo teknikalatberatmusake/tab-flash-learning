@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<usermenu id="00" description="User Menu">
+			<usermenuitem name="Breaker/Attachment Settings" />
+			<usermenuitem name="User Message" />
+			<usermenuitem name="Screen Adjustment" />
+			<usermenuitem name="Clock Adjustment" />
+			<usermenuitem name="Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="01" description="ユーザーメニュ－">
+			<usermenuitem name="ブレーカ/アタッチメント設定" />
+			<usermenuitem name="メッセージ表示" />
+			<usermenuitem name="画面調整" />
+			<usermenuitem name="時計調整" />
+			<usermenuitem name="言語設定/Language" />
+			<usermenuitem name="エコノミーモード調整" />
+	</usermenu>
+	<usermenu id="02" description="用户菜单">
+			<usermenuitem name="附属装置设定" />
+			<usermenuitem name="信息显示" />
+			<usermenuitem name="画面调整" />
+			<usermenuitem name="时钟调整" />
+			<usermenuitem name="语言设定/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="03" description="Menu utilisateur">
+			<usermenuitem name="Paramètres outils hyd." />
+			<usermenuitem name="Message utilisateur" />
+			<usermenuitem name="Réglages écran" />
+			<usermenuitem name="Réglage horloge" />
+			<usermenuitem name="Langue/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="04" description="Menu Usuario">
+			<usermenuitem name="Ajuste de Implemento" />
+			<usermenuitem name="Mensaje para usuario" />
+			<usermenuitem name="Ajuste de pantalla" />
+			<usermenuitem name="Ajuste de Reloj" />
+			<usermenuitem name="Lenguaje/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="05" description="Menu utilizador">
+			<usermenuitem name="Definicões de acessório" />
+			<usermenuitem name="Mensagem para o utilizador" />
+			<usermenuitem name="Ajustamento do monitor" />
+			<usermenuitem name="Alustamento do relógio" />
+			<usermenuitem name="Língua/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="06" description="Menù operatore">
+			<usermenuitem name="Regolazioni accessori" />
+			<usermenuitem name="Messaggi operatore" />
+			<usermenuitem name="Regolazioni monitor" />
+			<usermenuitem name="Regolazione orologio" />
+			<usermenuitem name="Lingua/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="07" description="Betriebsart">
+			<usermenuitem name="Einstellung Anbaugeraete" />
+			<usermenuitem name="Nachrichten" />
+			<usermenuitem name="Display einstellen" />
+			<usermenuitem name="Uhr stellen" />
+			<usermenuitem name="Sprache waehlen/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="08" description="Меню пользователя">
+			<usermenuitem name="Установка дополнительного оборудования" />
+			<usermenuitem name="Заметки пользователя" />
+			<usermenuitem name="Настройка экрана" />
+			<usermenuitem name="Установка времени" />
+			<usermenuitem name="Русский/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+	<usermenu id="09" description="Kullanıcı Menüsü">
+			<usermenuitem name="Ataşman Ayarları" />
+			<usermenuitem name="Kullanıcı mesajı" />
+			<usermenuitem name="Ekran Ayarı" />
+			<usermenuitem name="Saat Ayarı" />
+			<usermenuitem name="Lisan/Language" />
+			<usermenuitem name="Economy Mode Adjustment" />
+	</usermenu>
+</input>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<tools id="00" description="Select Menu" noATT="No" type1="Select" type2="Oil Flow Setting" minTxt="Min" maxTxt="Max">
+			<item name="Breaker"  />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="01" description="設定メニュー" noATT="No" type1="設定選択" type2="流量設定" minTxt="Min" maxTxt="Max">
+			<item name="ブレーカ" />
+			<item name="アタッチメント" />
+	</tools>
+	<tools id="02" description="附属装置设定菜单" noATT="No" type1="选择附属装置设定" type2="附属装置流量设定" minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="03" description="Menu sélection outil hyd." noATT="No" type1="Sélection outil hyd." type2="Réglage débit outil hyd." minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="04" description="Menu selección implemento" noATT="No" type1="Selección de implemento" type2="Selec caudal acei implemento" minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="05" description="Menu selecção de acessório" noATT="No" type1="Selecção de acessório" type2="Ajus. caudal p/ o acessório" minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="06" description="Menù selezione accessori" noATT="No" type1="Selezione accessori" type2="Regolaz. portata accessori" minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="07" description="Zusatzkreis Einstellungen" noATT="No" type1="Zusatzkreis aktivieren" type2="Zusatzkreis Litereinstellung" minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="08" description="Выбор меню доп.оборудования" noATT="No" type1="Выбор доп.оборудования" type2="Рег. масл.потока доп.оборуд." minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+	<tools id="09" description="Ataşman Seçim Menüsü" noATT="No" type1="Ataşman Seçimi" type2="Ataşman Yağ Debi Ayarı" minTxt="Min" maxTxt="Max">
+			<item name="Breaker" />
+			<item name="2-Way Attachment" />
+	</tools>
+</input>

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Interruptor OFF">  
+		<pageParagraph><![CDATA[“Off” se utliza para apagar completamente el sistema de control de clima. ]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="OFF switch">  
+		<pageParagraph><![CDATA[Off selects to switch the climate control system off completely. ]]></pageParagraph>
+	</page>
+</input>

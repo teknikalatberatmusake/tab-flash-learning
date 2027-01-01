@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<workingmodes id="00" txtStart="9999 To Start Monitoring" txtSelect="Select">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="01" txtStart="9999 表示実行" txtSelect="選択">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="02" txtStart="9999 屏幕显示" txtSelect="选择">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="03" txtStart="9999 Pour commencer mesures" txtSelect="Sélect.">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="04" txtStart="9999 Ir a pantalla visualización" txtSelect="Seleccionar">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="05" txtStart="9999 Iniciar a monitorização" txtSelect="Selecionar">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="06" txtStart="9999 Per iniziare il monitoraggio" txtSelect="Scegli">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="07" txtStart="9999 Statusabfragen starten" txtSelect="Auswahl">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="08" txtStart="9999 Отображение данных на экране" txtSelect="Выбор">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+	<workingmodes id="09" txtStart="9999 Görüntülemeye başla" txtSelect="Seçin">
+			<mode number="00200" name="Controller Model Select" />
+			<mode number="00201" name="Machine ID" />
+			<mode number="01002" name="Engine speed" />
+			<mode number="01601" name="2nd Eng. Speed Command" />
+			<mode number="01100" name="F Pump Pressur" />
+			<mode number="01101" name="R Pump Pressure" /> 
+			<mode number="07400" name="Boom Raise PPC Pressure" /> 
+			<mode number="07200" name="Arm Curl PPC Pressure" /> 
+			<mode number="07300" name="Bucket Curl PPC Pressure" />
+			<mode number="07301" name="Bucket Dump PPC Pressure" />
+			<mode number="09001" name="Swing left PPC Pressure" />
+			<mode number="09002" name="Swing right PPC Pressure" />
+			<mode number="04107" name="Coolant Temperature" />
+			<mode number="04401" name="Hydr. Oil Temperature" /> 
+			<mode number="01300" name="PC-EPC Sol. Curr.(F)" />
+			<mode number="01302" name="PC-EPC Sol. Curr.(R)" /> 
+			<mode number="01500" name="LS-EPC Sol. Curr." /> 
+			<mode number="08000" name="Merge-divider Sol. Curr.(Main)" />
+			<mode number="08001" name="Merge-divider Sol. Curr.(LS)" /> 
+			<mode number="01700" name="Service Sol. Curr." /> 
+			<mode number="03200" name="Battery Voltage" />
+			<mode number="03203" name="Battery Power Supply" />
+			<mode number="04300" name="Battery Charge Vol." />
+			<mode number="36400" name="Rail Pressure" />
+			<mode number="37400" name="Ambient Pressure" /> 
+			<mode number="18500" name="Charge Temperature" /> 
+			<mode number="36500" name="Boost Pressure" /> 
+			<mode number="36700" name="Engine Torque Ratio" /> 
+			<mode number="18700" name="Engine Output Torque" /> 
+			<mode number="03000" name="Fuel Dial Pos Sens Volt" /> 
+			<mode number="04200" name="Fuel Level Sensor Vol." />
+			<mode number="04105" name="Eng. Water Temp. Vol." />
+			<mode number="04402" name="Hydr. Temp. Sonser Vol." />
+			<mode number="37401" name="Ambient Press Sens Volt" />
+			<mode number="18501" name="Charge Temp Sens Volt" />
+			<mode number="36501" name="Charge Press Sens Volt" />
+			<mode number="36401" name="Rail Pressure Sens Volt" />
+			<mode number="17500" name="Engine Power Mode" />
+			<mode number="31701" name="Throttle Position" />
+			<mode number="31706" name="Final Throttle Position" />
+			<mode number="18600" name="Inject Fueling Command" /> 
+			<mode number="36200" name="Rail Press Command" /> 
+			<mode number="36300" name="Injection Timing Command" /> 
+			<mode number="37300" name="Fuel Rate" />
+			<mode number="01602" name="2nd Eng. Speed Command" />
+			<mode number="13113" name="Main Pump Absorb Torque" /> 
+			<mode number="15900" name="Boom Bottom Pressure" />
+			<mode number="01900" name="Pressure Switch 1" />
+			<mode number="01901" name="Pressure Switch 2" />
+			<mode number="02300" name="Solenoid Valve 1" />
+			<mode number="02301" name="Solenoid Valve 2 Service Return" /> 
+			<mode number="02200" name="Switch Input 1" />
+			<mode number="02201" name="Switch Input 2" />
+			<mode number="02202" name="Switch Input 3 Key Switch " />
+			<mode number="02204" name="Switch Input 5" />
+			<mode number="04500" name="Monitor input 1" />
+			<mode number="04501" name="Monitor Input 2" />
+			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
+			<mode number="04503" name="Monitor Function" />
+			<mode number="04504" name="Monitor 1st & 2nd" />
+			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04506" name="Monitor 5th Row" />
+			<mode number="18800" name="Water In Fuel " />
+			<mode number="20216" name="ECM Build Version" />
+			<mode number="20217" name="ECM CAL Data Ver" />
+			<mode number="18900" name="ECM Internal Temp" />
+			<mode number="20400" name="ECM Serial No" />
+			<mode number="20227" name="Monitor Ass'y " />
+			<mode number="20402" name="Monitor Serial No" />
+			<mode number="20228" name="Monitor Prog." />
+			<mode number="20229" name="Pump Con. Ass'y " />
+			<mode number="20403" name="Pump Con. Serial" />
+			<mode number="20230" name="Pump Con. Prog." />
+	</workingmodes>
+</input>
