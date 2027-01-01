@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Pengaturan (Settings)" cbUnits0="SI Unit" cbUnits1="Metric Unit" cbUnits2="Imperial Unit" cbDegrees0="Celcius" cbDegrees1="Fahrenheit" cbPasswords0="Enabled" cbPasswords1="Disabled" startupPasswords0="Start up password enabled" startupPasswords1="Start up password disabled">
+		<pageParagraph><![CDATA[Di sini tersedia pintasan pengaturan penting monitor panel agar mudah diubah dalam simulator.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Units (satuan):</B><BR>Di monitor asli, satuan dapat diubah pada Default di dalam Service Menu.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Degrees (suhu):</B><BR>Fahrenheit digunakan pada satuan Imperial. Celsius digunakan pada satuan SI dan Metric.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Passwords (kata sandi):</B><BR>Di monitor asli, kata sandi dapat diaktifkan atau dinonaktifkan melalui Default di dalam Service Menu.]]></pageParagraph>
+	</page>
+</input>

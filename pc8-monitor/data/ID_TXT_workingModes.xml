@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Tombol Mode Kerja">
+		<pageParagraph><![CDATA[Tekan tombol ini untuk berganti mode kerja secara berurutan: P - E - L - B - ATT - P. Saat mode B dipilih, muncul layar konfirmasi breaker. Operator harus mengonfirmasi mode B.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power</B><BR>Daya dan produktivitas maksimum, siklus kerja cepat.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy</B><BR>Efisiensi bahan bakar lebih baik.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting</B><BR>Tekanan hidrolik meningkat sebesar 7%.]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker</B><BR>RPM engine optimum, aliran hidrolik satu arah (simplex).]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment</B><BR>Daya mode P, service valve aktif dengan aliran dua arah (duplex).]]></pageParagraph>
+	</page>
+</input>

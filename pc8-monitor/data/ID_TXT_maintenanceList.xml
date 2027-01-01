@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Mode Perawatan (Maintenance)">
+		<pageParagraph><![CDATA[Jika simbol peringatan muncul atau perawatan telah dilakukan, tekan F5 untuk melihat jadwal perawatan yang jatuh tempo dan mencatat pekerjaan yang telah selesai.]]></pageParagraph>
+		<pageParagraph><![CDATA[<B>Tekan dan tahan F6 selama 3 detik</B> untuk mengonfirmasi perawatan. Catatan disimpan dan penghitung waktu direset.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Kondisi normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Ikon hijau<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktu perawatan mendekat</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Ikon kuning<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Waktunya perawatan</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Ikon merah<BR>]]></pageParagraph>
+	</page>
+</input>

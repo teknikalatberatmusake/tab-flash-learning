@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Pengaturan Bawaan">
+		<pageParagraph><![CDATA[Menu Default memungkinkan teknisi mengubah pengaturan awal yang digunakan setiap kali unit dihidupkan.]]></pageParagraph>
+		<pageParagraph><![CDATA[<LI>01 Mode saat key ON</LI><LI>02 Satuan pengukuran</LI><LI>03 Dengan/tanpa attachment</LI><LI>04 Kata sandi ATT/Maintenance</LI><LI>05 Pengaturan kamera</LI><LI>06 Tampilan ECO</LI><LI>07 Deteksi breaker otomatis</LI>]]></pageParagraph>
+		<pageParagraph><![CDATA[Pilihan untuk mengembalikan seluruh setelan pabrik tidak terlihat pada menu. Dalam simulator, masukkan <b>10</b> dari menu Default, lalu tekan <b>F6 (CONFIRM)</b>.]]></pageParagraph>
+	</page>
+</input>

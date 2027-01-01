@@ -2,6 +2,9 @@
   'use strict';
   const root = new URL('./', location.href);
 
+  // Indonesian help is the default; ?lang=en preserves the original help XML.
+  // Machine menus, codes, SWF and images are not changed.
+  const useIndonesian = new URLSearchParams(location.search).get('lang') !== 'en';
   // The Flash text templates render when their stylesheet is loaded. Warm the original
   // text XML first so slow network requests do not leave the help field as "undefined".
   const textFiles = ["TXT_home.xml","TXT_operatorMode.xml","TXT_userMenu.xml","TXT_serviceIntro.xml","TXT_serviceMode.xml","TXT_settings.xml","TXT_global.xml","TXT_default.xml","TXT_abnormalityRecord.xml","TXT_abnormalityRecordAirco.xml","TXT_abnormalityRecordElec.xml","TXT_abnormalityRecordMech.xml","TXT_adjustment.xml","TXT_adjustmentATT.xml","TXT_adjustmentF.xml","TXT_adjustmentR.xml","TXT_adjustmentTravelSpeed.xml","TXT_aircoAC.xml","TXT_aircoAUTO.xml","TXT_aircoDirection.xml","TXT_aircoFan.xml","TXT_aircoOFF.xml","TXT_aircoTemp.xml","TXT_aircoVentilation.xml","TXT_autoDecel.xml","TXT_BATTAdjustment.xml","TXT_BATTAdjustment2.xml","TXT_BATTAdjustment3.xml","TXT_BATTAdjustment4.xml","TXT_BATTAdjustment5.xml","TXT_BATTAdjustment6.xml","TXT_BATTAdjustment7.xml","TXT_BATTAdjustment8.xml","TXT_BATTAdjustment9.xml","TXT_buzzerCancel.xml","TXT_cameraScreen.xml","TXT_clockAdjustment.xml","TXT_clockSMR.xml","TXT_cylinderCutout.xml","TXT_defaultAttachment.xml","TXT_defaultBreakerDetect.xml","TXT_defaultCamera.xml","TXT_defaultEcoDisplay.xml","TXT_defaultKeyOnMode.xml","TXT_defaultPassword.xml","TXT_defaultUnit.xml","TXT_demoMode.xml","TXT_economyAdjustment.xml","TXT_fuelConsumption.xml","TXT_komtraxSettings.xml","TXT_komtraxSettingsGPS.xml","TXT_komtraxSettingsSN.xml","TXT_komtraxSettingsTerminal.xml","TXT_languageAdjustment.xml","TXT_languageChoice.xml","TXT_maintenanceList.xml","TXT_maintenanceModeChange.xml","TXT_maintenanceRecord.xml","TXT_monitoringList.xml","TXT_noInjection.xml","TXT_passWord.xml","TXT_passWordStartup.xml","TXT_phoneNumber.xml","TXT_screenAdjustment.xml","TXT_serviceMessage.xml","TXT_speedModes.xml","TXT_userMessage.xml","TXT_washerButton.xml","TXT_wiperModes.xml","TXT_workingModes.xml"];
@@ -11,8 +14,13 @@
   const stylesheetUrl = new URL('data/MP_txt.css', root).href;
   function cachedText(href) {
     if (!textCache.has(href)) {
-      const pending = nativeFetch(href, {cache:'force-cache'}).then(async response => {
-        if (!response.ok) return null;
+      const original = new URL(href);
+      const localized = new URL('ID_' + original.pathname.split('/').pop(), original);
+      localized.searchParams.set('v', 'id-1');
+      const source = useIndonesian ? localized.href : href;
+      const pending = nativeFetch(source, {cache:'force-cache'}).catch(() => null).then(async response => {
+        if ((!response || !response.ok) && source !== href) response = await nativeFetch(href, {cache:'force-cache'});
+        if (!response?.ok) return null;
         const copy = response.clone();
         await response.arrayBuffer();
         return copy;

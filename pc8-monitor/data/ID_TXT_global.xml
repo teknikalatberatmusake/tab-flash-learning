@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<language id="00">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="01">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="02">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="03">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="04">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="05">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="06">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="07">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="08">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+	<language id="09">
+		<param id="button1" value="» HOME" />
+		<param id="button2" value="» OPERATOR MODE" />
+		<param id="button3" value="» SERVICE MODE" />
+		<param id="button4" value="» DEMO MODE" />
+		<param id="button5" value="» SETTINGS" />
+		<param id="aircoTXT" value="Pengaturan AC" />
+		<param id="exitTXT" value="Terima kasih" />
+	</language>
+</config>
