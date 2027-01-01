@@ -2,7 +2,7 @@
 <input>
 	<settings id="00">
 			<mode name="Terminal Status" />
-			<mode name="GPS & Communication" />
+			<mode name="GPS &amp; Communication" />
 			<mode name="Modem S/N" />
 	</settings>
 	<settings id="01">
@@ -27,7 +27,7 @@
 	</settings>	
 	<settings id="05">
 			<mode name="Condições do terminal" />
-			<mode name="Condições do GPS & Comunic." />
+			<mode name="Condições do GPS &amp; Comunic." />
 			<mode name="Endereço IP" />
 	</settings>	
 	<settings id="06">
@@ -37,7 +37,7 @@
 	</settings>	
 	<settings id="07">
 			<mode name="Terminal Status" />
-			<mode name="GPS & Communication" />
+			<mode name="GPS &amp; Communication" />
 			<mode name="IP-Adresse" />
 	</settings>	
 	<settings id="08">

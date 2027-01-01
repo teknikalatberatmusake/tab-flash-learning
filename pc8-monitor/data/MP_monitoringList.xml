@@ -60,8 +60,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -135,8 +135,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -210,8 +210,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -285,8 +285,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -360,8 +360,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -435,8 +435,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -510,8 +510,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -585,8 +585,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -660,8 +660,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
@@ -735,8 +735,8 @@
 			<mode number="04501" name="Monitor Input 2" />
 			<mode number="04502" name="Monitor Input 3 Swing Brake Sw." />
 			<mode number="04503" name="Monitor Function" />
-			<mode number="04504" name="Monitor 1st & 2nd" />
-			<mode number="04505" name="Monitor 3rd & 4th" />
+			<mode number="04504" name="Monitor 1st &amp; 2nd" />
+			<mode number="04505" name="Monitor 3rd &amp; 4th" />
 			<mode number="04506" name="Monitor 5th Row" />
 			<mode number="18800" name="Water In Fuel " />
 			<mode number="20216" name="ECM Build Version" />
