@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Dirección del Ventilador">  
+		<pageParagraph><![CDATA[Este interruptor se puede colocar en 6 posiciones de caudal de aire diferente para cumplir con la preferencia del operador.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Blower direction">  
+		<pageParagraph><![CDATA[This switch toggles through the 6 air flow setiings for the cab to meet each operators preference.]]></pageParagraph>
+	</page>
+</input>

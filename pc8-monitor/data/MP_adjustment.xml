@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<adjustment id="00" txtChange="Change Value">
+			<item name="Pump Absorption Torque (F)" />
+			<item name="Pump Absorption Torque (R)" />
+			<item name="Low Speed" />
+			<item name="Attachment Flow Adjustment" />
+	</adjustment>
+	<adjustment id="01" txtChange="パラメータ設定">
+			<item name="ポンプ吸収トルク（Ｆ）" />
+			<item name="ポンプ吸収トルク（Ｒ）" />
+			<item name="走行Ｌｏ速度設定" />
+			<item name="複合時ＡＴＴ流量調整" />
+	</adjustment>
+	<adjustment id="02" txtChange="设定参数">
+			<item name="泵吸收扭矩（前）" />
+			<item name="泵吸收扭矩（后）" />
+			<item name="行走低速设定" />
+			<item name="复合操作时ATT流量调整" />
+	</adjustment>
+	<adjustment id="03" txtChange="Changer valeur">
+			<item name="Couple absorption pompe (F)" />
+			<item name="Couple absorption pompe (R)" />
+			<item name="Vitesse lente" />
+			<item name="Réglage débit outil hyd." />
+	</adjustment>
+	<adjustment id="04" txtChange="Cambiar valor">
+			<item name="Par de absorción Bomba (F)" />
+			<item name="Par de absorción Bomba (R)" />
+			<item name="Velocidad baja" />
+			<item name="Ajuste de caudal implemento" />
+	</adjustment>
+	<adjustment id="05" txtChange="Mudar valor">
+			<item name="Binário Absorção bomba (F)" />
+			<item name="Binário Absorção bomba (T)" />
+			<item name="Baixa velocidade" />
+			<item name="Ajustar caudal de acessório" />
+	</adjustment>
+	<adjustment id="06" txtChange="Modifica valore">
+			<item name="Assorbimento pompa ant. (F)" />
+			<item name="Assorbimento pompa post. (R)" />
+			<item name="Bassa velocità trasl. (Lo)" />
+			<item name="Regolaz. portata accessori" />
+	</adjustment>
+	<adjustment id="07" txtChange="Einstellwert aendern">
+			<item name="Leistungsaufnahme Pumpe v" />
+			<item name="Leistungsaufnahme Pumpe h" />
+			<item name="Low Speed" />
+			<item name="Mengeneinstellung Zusatzkreis" />
+	</adjustment>
+	<adjustment id="08" txtChange="Изменение параметра">
+			<item name="Момент погл. насоса (F)" />
+			<item name="Момент погл. насоса (R)" />
+			<item name="Пониженная скорость движения" />
+			<item name="Регулир. потока доп.оборуд." />
+	</adjustment>
+	<adjustment id="09" txtChange="Değişim değeri">
+			<item name="Pompa Emiş Torku (Ön)" />
+			<item name="Pompa Emiş Torku (Arka)" />
+			<item name="Düşük Devir" />
+			<item name="Ataşman debi ayarı" />
+	</adjustment>
+</input>

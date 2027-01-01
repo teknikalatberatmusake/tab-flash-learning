@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Bienvenido al Modo de Demo">
+		<pageParagraph><![CDATA[Este es el simulador del panel monitor de la PC-8 de Komatsu. Este aplicación explica todas las funciones disponibles por medio del panel monitor.]]></pageParagraph>
+		<pageParagraph><![CDATA[Presione “Modo de Operador” en las pantallas de navegación superior para probar las funciones de operación de la máquina.]]></pageParagraph>
+		<pageParagraph><![CDATA[Presione “Modo de Servicio” para ingresar en el Modo de Servicio del Panel Monitor. El presionar “Settings” permite activar una contraseña etc…]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Welcome to Demo Mode">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Operator Mode" in the top navigation to test the machine's operator functions.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press "Service Mode" to enter the monitor panel's Service Mode. Press "Settings" will give you the ability to set Passwords etc...]]></pageParagraph>
+		<pageParagraph><![CDATA[<UL><a href='asfunction:startDemoMode'>» Start Demo Mode</a></UL>]]></pageParagraph>
+	</page>
+</input>

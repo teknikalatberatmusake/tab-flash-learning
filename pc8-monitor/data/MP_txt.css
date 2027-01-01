@@ -1,0 +1,44 @@
+p {
+  color: #00327A;
+  font-family: Tahoma, MS Gothic, Verdana, Arial;
+  font-size: 14px;
+  display:block;
+}
+
+h1 {
+  color: #00327A;
+  font-family: Tahoma, MS Gothic, Verdana, Arial;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+ul {
+	margin-left: 10px;
+	margin-right: 20px;
+	font-size: 14px;
+}
+
+li {
+	font-weight: normal;
+}
+
+a:link {
+  color: #ff0000;
+  text-decoration: none;
+}
+
+a:hover{
+  color: #f3af00;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #ff0000;
+  text-decoration: none;
+}
+
+a:active {
+  color: #ff0000;
+  text-decoration: none;
+}
+

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Attachment flow adjustment">
+		<pageParagraph><![CDATA[During <b>compound operation</b> between the <b>boom</b> raise and service functions, the distribution of flow from the hydraulic pump would choose to go to the service spool (least load), therefore the ability to alter the flow distribution is given here. By selecting the different values below we alter the balance of flow between the BOOM & SERVICE spools. B and ATT modes only.]]></pageParagraph>
+		<pageParagraph><![CDATA[ATT flow rate adjustment for compound operation during boom RAISE:<UL><LI>003 = 38%</LI><LI>002 = 100% (default)</LI><LI>001 = 70%</LI><LI>000 = 50%</LI></UL>]]></pageParagraph>
+	</page>
+</input>

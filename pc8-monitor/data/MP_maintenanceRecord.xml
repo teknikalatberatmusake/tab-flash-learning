@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<maintenancerecord id="00" description="Maintenance Record" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Engine Oil Change" />
+			<maintenanceitem number="02" name="Eng Oil Filter Change" />
+			<maintenanceitem number="03" name="Fuel Main Filter Change" />
+			<maintenanceitem number="41" name="Fuel Pre Filter Change" />
+			<maintenanceitem number="04" name="Hyd Oil Filter Change" />
+			<maintenanceitem number="05" name="H/Tank Breather Change" />
+			<maintenanceitem number="07" name="Damper Case Service" />
+			<maintenanceitem number="08" name="Final Drive Oil Change" />
+			<maintenanceitem number="09" name="S/Machinery Oil Change" />
+			<maintenanceitem number="10" name="Hydraulic Oil Change" />
+	</maintenancerecord>
+	<maintenancerecord id="01" description="メンテナンス履歴" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="エンジンオイル交換" />
+			<maintenanceitem number="02" name="エンジンオイルフィルタ交換" />
+			<maintenanceitem number="03" name="燃料メインフィルタ交換" />
+			<maintenanceitem number="04" name="燃料プレフィルタ交換" />
+			<maintenanceitem number="05" name="作動油フィルタ交換" />
+			<maintenanceitem number="06" name="作動油タンクブリーザ交換" />
+			<maintenanceitem number="07" name="ダンパケースオイル点検補充" />
+			<maintenanceitem number="08" name="ファイナルケースオイル交換" />
+			<maintenanceitem number="09" name="マシナリケースオイル交換" />
+			<maintenanceitem number="10" name="作動油交換" />
+	</maintenancerecord>
+	<maintenancerecord id="02" description="保养记录" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="发动机油更换" />
+			<maintenanceitem number="02" name="机油滤芯更换" />
+			<maintenanceitem number="03" name="燃油滤芯（主）更换" />
+			<maintenanceitem number="04" name="燃油滤芯（副）更换" />
+			<maintenanceitem number="05" name="液压油滤芯更换" />
+			<maintenanceitem number="06" name="液压油箱通气装置滤芯更换" />
+			<maintenanceitem number="07" name="减震器油位检查补充" />
+			<maintenanceitem number="08" name="终传动油更换" />
+			<maintenanceitem number="09" name="回转机构油更换" />
+			<maintenanceitem number="10" name="液压油更换" />
+	</maintenancerecord>
+	<maintenancerecord id="03" description="Historique maintenance" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Intervalle chgt. huile moteur" />
+			<maintenanceitem number="02" name="Intervalle chgt filtr huil mot" />
+			<maintenanceitem number="03" name="Intervalle chgt filtre GO" />
+			<maintenanceitem number="04" name="Intervalle chgt préfiltre GO" />
+			<maintenanceitem number="05" name="Intervalle chgt filtr huil hyd" />
+			<maintenanceitem number="06" name="Intervalle chgt renifl res hyd" />
+			<maintenanceitem number="07" name="Damper Case Service" />
+			<maintenanceitem number="08" name="Commande finale" />
+			<maintenanceitem number="09" name="chgt huile mot orient" />
+			<maintenanceitem number="10" name="chgt huile hyd" />
+	</maintenancerecord>
+	<maintenancerecord id="04" description="Registrode mantenimiento" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Cambio de aceite motor" />
+			<maintenanceitem number="02" name="Cambio de filtro aceite motor" />
+			<maintenanceitem number="03" name="Cambio Filtro (Ppal) Aceite " />
+			<maintenanceitem number="04" name="Cambio Filtro (Sub) Aceite " />
+			<maintenanceitem number="05" name="Cambio filtro aceit Hidraúlico" />
+			<maintenanceitem number="06" name="Cambio respiradero tanq/Hid " />
+			<maintenanceitem number="07" name="Revisión del amortiguador" />
+			<maintenanceitem number="08" name="Camio de aceite mandos finales" />
+			<maintenanceitem number="09" name="Cambio de aceite motor de giro" />
+			<maintenanceitem number="10" name="Cambio Aceite hidráulico" />
+	</maintenancerecord>
+	<maintenancerecord id="05" description="Registo de manutenção" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Mudança do óleo do motor" />
+			<maintenanceitem number="02" name="Mudança filtro óleo do motor" />
+			<maintenanceitem number="03" name="Mudança do filtro comb. (princ.)" />
+			<maintenanceitem number="04" name="Mudança do filtro comb. (sec.)" />
+			<maintenanceitem number="05" name="Mudança do óleo hidráulico" />
+			<maintenanceitem number="06" name="Mudança respiro tanque do hid." />
+			<maintenanceitem number="07" name="Cárter do amortecedor vibração" />
+			<maintenanceitem number="08" name="Mudança óleo trans. finais" />
+			<maintenanceitem number="09" name="Mudança óleo mecânismo rotação" />
+			<maintenanceitem number="10" name="Mudança óleo hidráulico" />
+	</maintenancerecord>
+	<maintenancerecord id="06" description="Storico manutenzione" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Int. Cambio olio motore" />
+			<maintenanceitem number="02" name="Int. Cambio filtro olio motore" />
+			<maintenanceitem number="03" name="Int. Cambio filtro carburante" />
+			<maintenanceitem number="04" name="Int. Cambio prefiltro carbur." />
+			<maintenanceitem number="05" name="Int. Cambio filtro olio idrau." />
+			<maintenanceitem number="06" name="Int. Cambio sfiato serb. Idr." />
+			<maintenanceitem number="07" name="Int. Cambio olio presa PTO" />
+			<maintenanceitem number="08" name="Int. Cambio olio ridut. finali" />
+			<maintenanceitem number="09" name="Int. Cambio olio ridut. Rotaz." />
+			<maintenanceitem number="10" name="Int. Cambio olio idraulico" />
+	</maintenancerecord>
+	<maintenancerecord id="07" description="Service Historie" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Motoroelwechsel" />
+			<maintenanceitem number="02" name="Motoroelfilter ersetzen" />
+			<maintenanceitem number="03" name="Kraftstofffilter1 ersetzen" />
+			<maintenanceitem number="04" name="Kraftstofffilter2 ersetzen" />
+			<maintenanceitem number="05" name="Hydraulikoelfilterwechsel" />
+			<maintenanceitem number="06" name="Hyd.Tankentluefter ers." />
+			<maintenanceitem number="07" name="PTO-Getriebeoelwechsel" />
+			<maintenanceitem number="08" name="Endantriebsoelwechsel" />
+			<maintenanceitem number="09" name="Schwenkgetriebeoelwechsel" />
+			<maintenanceitem number="10" name="Hydraulikoelwechsel" />
+	</maintenancerecord>
+	<maintenancerecord id="08" description="История техобслуживания" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Период замены масла двигателя" />
+			<maintenanceitem number="02" name="Период зам.масл.фильтра двиг." />
+			<maintenanceitem number="03" name="Период замены топл. фильтра" />
+			<maintenanceitem number="04" name="Период зам. доп. топл. фильтра" />
+			<maintenanceitem number="05" name="Период зам. фильтра раб. жидк." />
+			<maintenanceitem number="06" name="Период замены сапуна гидробака" />
+			<maintenanceitem number="07" name="Период обслуживания масла МОМ" />
+			<maintenanceitem number="08" name="Период зам. масла в кон.перед." />
+			<maintenanceitem number="09" name="Период зам. масла ред. повор." />
+			<maintenanceitem number="10" name="Период замены гидр. масла" />
+	</maintenancerecord>
+	<maintenancerecord id="09" description="Bakım Kaydı" textFreq1="Change" textFreq2="Freq" textPrev1="Prev" textPrev2="Change">
+			<maintenanceitem number="01" name="Motor Yağ Değişim Aralığı" />
+			<maintenanceitem number="02" name="Motor Yağ Filtresi Değişim Aralığı" />
+			<maintenanceitem number="03" name="Yakıt Filtresi(Ana) Değişim Aralığı" />
+			<maintenanceitem number="04" name="Yakıt Filtresi Değişim Aralığı" />
+			<maintenanceitem number="05" name="Hidrolik Yağ Filtresi Değişim Aralığı" />
+			<maintenanceitem number="06" name="Hidr.Tank Havalandırması Değişim Aralığı" />
+			<maintenanceitem number="07" name="Damper Gövdesi Bakım Aralığı" />
+			<maintenanceitem number="08" name="Cer Yağı Değişim Aralığı" />
+			<maintenanceitem number="09" name="Kule Şanzumanı Yağ Değişim Aralığı" />
+			<maintenanceitem number="10" name="Hidrolik Yağ Değişim Aralığı" />
+	</maintenancerecord>
+</input>

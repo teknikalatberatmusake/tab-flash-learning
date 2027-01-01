@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<workingmodes id="00" txtHold="Hold" txtMonitoring="Monitoring">
+			<mode number="01002" name="Engine Speed" value="1039" />
+			<mode number="01100" name="F Pump Pressure" value="34" />
+			<mode number="07200" name="Arm Curl PPC Pressure" value="0" />
+			<mode number="36400" name="Rail Pressure" value="661" />			
+			<mode number="36200" name="Rail Press Command" value="659" />
+			<mode number="18600" name="Inject Fueling Command" value="15.3" />			
+	</workingmodes>
+	<workingmodes id="01" txtHold="ホールド" txtMonitoring="ホールド解除">
+			<mode number="01002" name="エンジン回転数" value="1039" />
+			<mode number="01100" name="Fポンプ圧" value="34" />
+			<mode number="07200" name="アーム掘削PPC圧" value="0" />
+			<mode number="36400" name="コモンレール圧" value="661" />			
+			<mode number="36200" name="最終コモンレール圧指令" value="659" />
+			<mode number="18600" name="最終噴射量指令(量)" value="15.3" />					
+	</workingmodes>
+	<workingmodes id="02" txtHold="保持" txtMonitoring="解除保持">
+			<mode number="01002" name="发动机转速" value="1039" />
+			<mode number="01100" name="前泵压力" value="34" />
+			<mode number="07200" name="斗杆挖掘PPC压力" value="0" />
+			<mode number="36400" name="共轨燃油压力" value="661" />			
+			<mode number="36200" name="共轨压力指令" value="659" />
+			<mode number="18600" name="最终喷油量指令" value="15.3" />		
+	</workingmodes>
+	<workingmodes id="03" txtHold="Figer" txtMonitoring="Mesurer">
+			<mode number="01002" name="Régime moteur" value="1039" />
+			<mode number="01100" name="Pression pompe F" value="34" />
+			<mode number="07200" name="Pression PPC rentrée balancier" value="0" />
+			<mode number="36400" name="Pression rampe" value="661" />			
+			<mode number="36200" name="Commande pression rampe" value="659" />
+			<mode number="18600" name="Commande d'injection" value="15.3" />		
+	</workingmodes>
+	<workingmodes id="04" txtHold="Fijar" txtMonitoring="monitorización">
+			<mode number="01002" name="Velocidad Máquina" value="1039" />
+			<mode number="01100" name="Presión Bomba F" value="34" />
+			<mode number="07200" name="Presión PPC rotación de brazo" value="0" />
+			<mode number="36400" name="Presión del CommonRail" value="661" />			
+			<mode number="36200" name="Presión comando CommonRaíl" value="659" />
+			<mode number="18600" name="Comando inyección combustible" value="15.3" />		
+	</workingmodes>
+	<workingmodes id="05" txtHold="Fixar" txtMonitoring="Monitorização">
+			<mode number="01002" name="Rotação do motor" value="1039" />
+			<mode number="01100" name="Pressão bomba frontal" value="34" />
+			<mode number="07200" name="Pressão PPC fecho braço" value="0" />
+			<mode number="36400" name="Pressão Régua Comum" value="661" />			
+			<mode number="36200" name="Comando da pressão da régua" value="659" />
+			<mode number="18600" name="Comando de inj. de combustível" value="15.3" />		
+	</workingmodes>
+	<workingmodes id="06" txtHold="Mantenere" txtMonitoring="Monitorare">
+			<mode number="01002" name="Giri motore" value="1039" />
+			<mode number="01100" name="Pressione pompa ant. (F)" value="34" />
+			<mode number="07200" name="Pressione PPC Chiu. 2° braccio" value="0" />
+			<mode number="36400" name="Pressione Common Rail CRI" value="661" />			
+			<mode number="36200" name="Pressione CRI richiesta" value="659" />
+			<mode number="18600" name="Iniezione gasolio richiesta" value="15.3" />		
+	</workingmodes>
+	<workingmodes id="07" txtHold="Wert halten" txtMonitoring="Statusabfragen">
+			<mode number="01002" name="Motordrehzahl" value="1039" />
+			<mode number="01100" name="Pumpendruck v" value="34" />
+			<mode number="07200" name="PPC Loeffel ein" value="0" />
+			<mode number="36400" name="Raildruck" value="661" />			
+			<mode number="36200" name="Raildrucksignal" value="659" />
+			<mode number="18600" name="Einspritzmenge" value="15.3" />			
+	</workingmodes>
+	<workingmodes id="08" txtHold="Удержание" txtMonitoring="Мониторинг">
+			<mode number="01002" name="Обороты двигателя" value="1039" />
+			<mode number="01100" name="Давление переднего насоса" value="34" />
+			<mode number="07200" name="Давление РРС подворота рукояти" value="0" />
+			<mode number="36400" name="Давление системы Common Rail" value="661" />			
+			<mode number="36200" name="Команда давления врыска" value="659" />
+			<mode number="18600" name="Команда начала впрыска" value="15.3" />			
+	</workingmodes>
+	<workingmodes id="09" txtHold="Tut" txtMonitoring="Görüntüleme">
+			<mode number="01002" name="Motor Devri" value="1039" />
+			<mode number="01100" name="Ön Pompa Basıncı" value="34" />
+			<mode number="07200" name="Arm PPC basıncı" value="0" />
+			<mode number="36400" name="common rail basıncı" value="661" />			
+			<mode number="36200" name="Common rail  basıncı komutu" value="659" />
+			<mode number="18600" name="Yakıt injeksiyon komutu" value="15.3" />			
+	</workingmodes>
+</input>

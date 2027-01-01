@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Detector de Aditamento Prefijado">
+		<pageParagraph><![CDATA[Esta función detecta el uso del sistema hidráulico y genera una pantalla de precaución para recordar al usuario operar el martillo en el modo “B” solamente.]]></pageParagraph>
+		<pageParagraph><![CDATA[Nota: Esta función puede estar activa bajo otras operaciones de la maquina en modos diferentes a martillo.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Default Breaker Detect">
+		<pageParagraph><![CDATA[This <b>feature</b> detects hydraulic system usage and causes a warning screen to remind users to operate a breaker in "B" mode only.]]></pageParagraph>
+		<pageParagraph><![CDATA[NOTE: This <b>feature</b> may activate under other non-breaker machine operations.]]></pageParagraph>
+	</page>
+</input>

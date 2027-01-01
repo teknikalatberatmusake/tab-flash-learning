@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<breakerdetect id="00">
+			<mode name="Enable" />
+			<mode name="Disable" />
+	</breakerdetect>
+	<breakerdetect id="01">
+			<mode name="Enable" />
+			<mode name="Disable" />
+	</breakerdetect>
+	<breakerdetect id="02">
+			<mode name="Enable" />
+			<mode name="Disable" />
+	</breakerdetect>
+	<breakerdetect id="03">
+			<mode name="Désactivé" />
+			<mode name="Activé" />
+	</breakerdetect>
+	<breakerdetect id="04">
+			<mode name="Deshabilitar" />
+			<mode name="Habilitar" />
+	</breakerdetect>
+	<breakerdetect id="05">
+			<mode name="Desligar" />
+			<mode name="Ligar" />
+	</breakerdetect>
+	<breakerdetect id="06">
+			<mode name="OFF" />
+			<mode name="ON" />
+	</breakerdetect>
+	<breakerdetect id="07">
+			<mode name="aus" />
+			<mode name="ein" />
+	</breakerdetect>
+	<breakerdetect id="08">
+			<mode name="Неспособн" />
+			<mode name="Способн" />
+	</breakerdetect>
+	<breakerdetect id="09">
+			<mode name="Devre dışı" />
+			<mode name="Devrede" />
+	</breakerdetect>
+</input>

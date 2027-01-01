@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Bienvenido">
+		<pageParagraph><![CDATA[Este es un simulador del panel monitor de las PC-8 de Komatsu. Esta aplicación explica todas las funciones disponibles por medio del panel monitor.]]></pageParagraph>
+		<pageParagraph><![CDATA[Presione “Modo de Operador”  en los interruptores de navegación superiores para poder explorar las funciones de operación de la máquina. Si usted desea ver el modo de demo de las funciones del panel monitor, haga click en ”Modo Demo” en los interruptores de navegación superior para ver una presentación que corre sola automáticamente. ”Regulaciones” le dará la capacidad de preseleccionar unidades de medida y cambiar grados de temperatura.]]></pageParagraph>
+		<pageParagraph><![CDATA[Para mayor información acerca de Komatsu, por favor visite: 
+<LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Mundial</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japón</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu Norte América</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europa</A></LI>]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Welcome">
+		<pageParagraph><![CDATA[This is a monitor panel simulator of Komatsu's PC's -8. This application explains all the features available through the monitor panel.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>"Operator Mode"</B> in the top navigation to start exploring the machine's operator functions. If you wish to see a demo mode of the monitor panel's features, click <B>"Demo mode"</B> in the top navigation to see a self running presentation. <B>"Settings"</B> will give you the ability to set default units and change degrees for measurement of temperature.]]></pageParagraph>
+		<pageParagraph><![CDATA[For more information about Komatsu, please visit: <LI><A HREF="http://www.komatsu.com" TARGET="_blank">Komatsu Worldwide</A></LI><LI><A HREF="http://www.komatsu.jp" TARGET="_blank">Komatsu Japan</A></LI><LI><A HREF="http://www.komatsuamerica.com" TARGET="_blank">Komatsu North America</A></LI><LI><A HREF="http://www.komatsueurope.com" TARGET="_blank">Komatsu Europe</A></LI>]]></pageParagraph>
+	</page>
+</input>

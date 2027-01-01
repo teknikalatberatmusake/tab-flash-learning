@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<settings id="00" type="Terminal Type" typeValue="TH300" comm="Komtrax Communication" commValue="Open" time="GMT Time" />
+	<settings id="01" type="端末設定" typeValue="TH300" comm="開局検査" commValue="完了" time="ＧＭＴ時刻" />
+	<settings id="02" type="终端设定" typeValue="TH300" comm="开局检查" commValue="完成" time="GMT时间" />
+	<settings id="03" type="Type terminal" typeValue="TH300" comm="Communication KOMTRAX" commValue="Ouvert" time="Heure GMT" />
+	<settings id="04" type="Tipo de terminal" typeValue="TH300" comm="Comunicación KOMTRAX" commValue="Abierta" time="Hora GMT" />
+	<settings id="05" type="Tipo de terminal" typeValue="TH300" comm="Comunicação KOMTRAX" commValue="Aberto" time="Fuso GMT" />
+	<settings id="06" type="Tipo di terminale" typeValue="TH300" comm="Comunicazione KOMTRAX" commValue="Aperta" time="Ora GMT" />
+	<settings id="07" type="Transceiver" typeValue="TH300" comm="KOMTRAX Verbindung" commValue="aufgebaut" time="GMT Zeit" />
+	<settings id="08" type="Тип терминала" typeValue="TH300" comm="Соединение KOMTRAX" commValue="Открыто" time="Время GMT" />
+	<settings id="09" type="Terminal Tipi" typeValue="TH300" comm="KOMTRAX Erişimi" commValue="Açık" time="GMT Zamanı" />
+</input>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<ecodisplay id="00" txtOn="ON" txtOff="OFF">
+			<mode name="ECO Mark" />
+			<mode name="ECO Guidance" />
+	</ecodisplay>
+	<ecodisplay id="01" txtOn="ON" txtOff="OFF">
+			<mode name="ＥＣＯ表示" />
+			<mode name="省エネガイダンス表示" />
+	</ecodisplay>
+	<ecodisplay id="02" txtOn="开" txtOff="关">
+			<mode name="ECO标志" />
+			<mode name="环保节能标志" />
+	</ecodisplay>
+	<ecodisplay id="03" txtOn="ON" txtOff="OFF">
+			<mode name="Indicateur ECO" />
+			<mode name="Guide ECO" />
+	</ecodisplay>
+	<ecodisplay id="04" txtOn="ON" txtOff="OFF">
+			<mode name="Indicador ECO" />
+			<mode name="Guía ECO" />
+	</ecodisplay>
+	<ecodisplay id="05" txtOn="Ligado" txtOff="Desligado">
+			<mode name="Indicador ECO" />
+			<mode name="Guia ECO" />
+	</ecodisplay>
+	<ecodisplay id="06" txtOn="ON" txtOff="OFF">
+			<mode name="Indicazioni ECO" />
+			<mode name="Guida ECO" />
+	</ecodisplay>
+	<ecodisplay id="07" txtOn="ein" txtOff="aus">
+			<mode name="Eco-Symbol" />
+			<mode name="Eco-Anzeige" />
+	</ecodisplay>
+	<ecodisplay id="08" txtOn="Вкл" txtOff="Выкл">
+			<mode name="Знак ECO" />
+			<mode name="Указания ЕСО" />
+	</ecodisplay>
+	<ecodisplay id="09" txtOn="ON" txtOff="OFF">
+			<mode name="ECO işareti" />
+			<mode name="ECO Yardımı" />
+	</ecodisplay>
+</input>

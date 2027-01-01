@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<emodes id="00">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="01">
+			<emode name="初期調整値" />
+			<emode name="エコノミー調整1" />
+			<emode name="エコノミー調整2" />
+			<emode name="エコノミー調整3" />
+	</emodes>
+	<emodes id="02">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="03">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="04">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="05">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="06">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="07">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="08">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+	<emodes id="09">
+			<emode name="Default" />
+			<emode name="Economy Adjustment 1" />
+			<emode name="Economy Adjustment 2" />
+			<emode name="Economy Adjustment 3" />
+	</emodes>
+</input>

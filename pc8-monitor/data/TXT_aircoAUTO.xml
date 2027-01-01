@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Interruptor AUTO">  
+		<pageParagraph><![CDATA[Este interruptor ajusta automáticamente la velocidad del ventilador y las salidas del calefactor / enfriador para lograr obtener la temperatura escogida por el operador. ]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="AUTO switch">  
+		<pageParagraph><![CDATA[This switch automatically sets the blower speed and heating/cooling outputs  to achieve the temperature setting requested by the operator. ]]></pageParagraph>
+	</page>
+</input>

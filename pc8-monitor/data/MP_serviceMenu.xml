@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<servicemenu id="00" description="Service Menu">
+			<servicemenuitem name="Monitoring" />
+			<servicemenuitem name="Abnormality Record" />
+			<servicemenuitem name="Maintenance Record" />
+			<servicemenuitem name="Maintenance Mode Change" />
+			<servicemenuitem name="Phone Number Entry" />
+			<servicemenuitem name="Default" />
+			<servicemenuitem name="Adjustment" />
+			<servicemenuitem name="Cylinder Cut-Out" />
+			<servicemenuitem name="No Injection" />
+			<servicemenuitem name="Fuel Consumption" />
+			<servicemenuitem name="KOMTRAX Settings" />
+			<servicemenuitem name="Service Message" />
+	</servicemenu>
+	<servicemenu id="01" description="サービスメニュ－">
+			<servicemenuitem name="モニタリング" />
+			<servicemenuitem name="故障履歴" />
+			<servicemenuitem name="メンテナンス履歴" />
+			<servicemenuitem name="メンテナンスモード変更" />
+			<servicemenuitem name="電話番号設定" />
+			<servicemenuitem name="初期値設定" />
+			<servicemenuitem name="調整" />
+			<servicemenuitem name="減筒モード運転" />
+			<servicemenuitem name="無噴射クランキング" />
+			<servicemenuitem name="燃費表示" />
+			<servicemenuitem name="ＫＯＭＴＲＡＸ設定表示" />
+			<servicemenuitem name="サービスメッセージ表示" />
+	</servicemenu>
+	<servicemenu id="02" description="服务菜单">
+			<servicemenuitem name="监控项目" />
+			<servicemenuitem name="故障记录" />
+			<servicemenuitem name="保养记录" />
+			<servicemenuitem name="保养模式变更" />
+			<servicemenuitem name="电话号码设定" />
+			<servicemenuitem name="初始值设定" />
+			<servicemenuitem name="调整" />
+			<servicemenuitem name="减缸模式" />
+			<servicemenuitem name="无喷射回转模式" />
+			<servicemenuitem name="燃油消耗" />
+			<servicemenuitem name="康查士设定显示" />
+			<servicemenuitem name="显示服务信息" />
+	</servicemenu>
+	<servicemenu id="03" description="Menu service">
+			<servicemenuitem name="Monitoring" />
+			<servicemenuitem name="Historique anomalies" />
+			<servicemenuitem name="Historique maintenance" />
+			<servicemenuitem name="Paramètres maintenance" />
+			<servicemenuitem name="Saisie N° télephone" />
+			<servicemenuitem name="Paramètres par défaut" />
+			<servicemenuitem name="Réglages avancés" />
+			<servicemenuitem name="Mode coupure injecteurs" />
+			<servicemenuitem name="Démarrage sans injection" />
+			<servicemenuitem name="Consommation GO" />
+			<servicemenuitem name="Paramètres KOMTRAX" />
+			<servicemenuitem name="Message service" />
+	</servicemenu>
+	<servicemenu id="04" description="Menu de servicio">
+			<servicemenuitem name="Monitorización" />
+			<servicemenuitem name="Registro de anomalías" />
+			<servicemenuitem name="Registrode mantenimiento" />
+			<servicemenuitem name="Modificar modo mantenimento" />
+			<servicemenuitem name="Intruducir Número teléfono" />
+			<servicemenuitem name="Predefinido" />
+			<servicemenuitem name="Ajustar" />
+			<servicemenuitem name="Modo Corte de inyectres" />
+			<servicemenuitem name="Arranque sin inyección" />
+			<servicemenuitem name="Consumo combustible" />
+			<servicemenuitem name="KOMTRAX Ajustes " />
+			<servicemenuitem name="Mensaje de servicio" />
+	</servicemenu>
+	<servicemenu id="05" description="Menu de Serviço">
+			<servicemenuitem name="Monitorização" />
+			<servicemenuitem name="Registo de anomalias" />
+			<servicemenuitem name="Registo de manutenção" />
+			<servicemenuitem name="Modificar modo de manutenção" />
+			<servicemenuitem name="Introduzir número telefone" />
+			<servicemenuitem name="Predefinido" />
+			<servicemenuitem name="Ajustar" />
+			<servicemenuitem name="Corte de injectores do motor" />
+			<servicemenuitem name="Arranque sem injecção" />
+			<servicemenuitem name="Consumo de combustível" />
+			<servicemenuitem name="Definições do KOMTRAX" />
+			<servicemenuitem name="Mensagem de serviço" />
+	</servicemenu>
+	<servicemenu id="06" description="Menù service">
+			<servicemenuitem name="Monitoraggio" />
+			<servicemenuitem name="Storico anomalie" />
+			<servicemenuitem name="Storico manutenzione" />
+			<servicemenuitem name="Modifica intervalli manut." />
+			<servicemenuitem name="Inserimento numero telefono" />
+			<servicemenuitem name="Default" />
+			<servicemenuitem name="Regolazioni" />
+			<servicemenuitem name="Esclusione cilindri motore" />
+			<servicemenuitem name="No iniezione-test compress." />
+			<servicemenuitem name="Consumo carburante" />
+			<servicemenuitem name="Impostazioni KOMTRAX" />
+			<servicemenuitem name="Messaggi service" />
+	</servicemenu>
+	<servicemenu id="07" description="Service Menue">
+			<servicemenuitem name="Maschinendaten" />
+			<servicemenuitem name="Fehlerspeicher" />
+			<servicemenuitem name="Service Historie" />
+			<servicemenuitem name="Service Modus aendern" />
+			<servicemenuitem name="Telefonnummer" />
+			<servicemenuitem name="Default" />
+			<servicemenuitem name="Einstellungen" />
+			<servicemenuitem name="Zylinderabschaltung" />
+			<servicemenuitem name="Einspritzung abschalten" />
+			<servicemenuitem name="Kraftstoffverbrauch" />
+			<servicemenuitem name="KOMTRAX Einstellungen" />
+			<servicemenuitem name="Service Nachricht" />
+	</servicemenu>
+	<servicemenu id="08" description="Меню техобслуживания">
+			<servicemenuitem name="Мониторинг" />
+			<servicemenuitem name="История неисправностей" />
+			<servicemenuitem name="История техобслуживания" />
+			<servicemenuitem name="Смена режима ТО" />
+			<servicemenuitem name="Установка номера телефона" />
+			<servicemenuitem name="Начальные установки" />
+			<servicemenuitem name="Настройка экрана" />
+			<servicemenuitem name="Уменьшенный расход?" />
+			<servicemenuitem name="Вращение двиг. без впрыска" />
+			<servicemenuitem name="Расход топлива" />
+			<servicemenuitem name="Настройка KOMTRAX" />
+			<servicemenuitem name="Сервисное сообщение" />
+	</servicemenu>
+	<servicemenu id="09" description="Servis Menüsü">
+			<servicemenuitem name="Görüntüleme" />
+			<servicemenuitem name="Anormallik Kaydı" />
+			<servicemenuitem name="Bakım Kaydı" />
+			<servicemenuitem name="Bakım Mod Değişikliği" />
+			<servicemenuitem name="Telefon No Giriş" />
+			<servicemenuitem name="Varsayılan" />
+			<servicemenuitem name="Ayarlama" />
+			<servicemenuitem name="Azaltılmış Silindir Modu" />
+			<servicemenuitem name="Püskürtmesiz  kranklama" />
+			<servicemenuitem name="Yakıt sarfiyatı" />
+			<servicemenuitem name="KOMTRAX Ayarları" />
+			<servicemenuitem name="Servis Mesajı" />
+	</servicemenu>
+</input>

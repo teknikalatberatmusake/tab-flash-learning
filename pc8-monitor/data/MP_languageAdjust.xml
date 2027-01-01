@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<languages id="00">
+			<language name="English" />
+			<language name="日本語/Japanese" />
+			<language name="中文/Chinese" />
+			<language name="Français/French" />
+			<language name="Español/Spanish" />
+			<language name="Português/Portuguese" />
+			<language name="Italiano/Italian" />
+			<language name="German/German" />
+			<language name="Русский/Russian" />
+			<language name="Türkçe/Turkish" />
+	</languages>
+	<languages id="01">
+			<language name="English/英語" />
+			<language name="日本語" />
+			<language name="中文/中国語" />
+			<language name="Français/フランス語" />
+			<language name="Español/スペイン語" />
+			<language name="Português/ポルトガル語" />
+			<language name="Italiano/イタリア語" />
+			<language name="German/ドイツ語" />
+			<language name="Русский/ロシア語" />
+			<language name="Türkçe/トルコ語" />
+	</languages>
+	<languages id="02">
+			<language name="English/英文" />
+			<language name="日本語/日文" />
+			<language name="中文" />
+			<language name="Français/法语" />
+			<language name="Español/西班牙语" />
+			<language name="Português/葡萄牙语" />
+			<language name="Italiano/意大利语" />
+			<language name="German/德语" />
+			<language name="Русский/俄语" />
+			<language name="Türkçe/土耳其语" />
+	</languages>
+	<languages id="03">
+			<language name="English/Anglais" />
+			<language name="日本語/Japonais" />
+			<language name="中文/Chinois" />
+			<language name="Français" />
+			<language name="Español/Espagnol" />
+			<language name="Português/Portugais" />
+			<language name="Italiano/Italien" />
+			<language name="German/Allemand" />
+			<language name="Русский/Russe" />
+			<language name="Türkçe/Turc" />
+	</languages>
+	<languages id="04">
+			<language name="English/Inglés" />
+			<language name="日本語/Japonés" />
+			<language name="中文/Chino" />
+			<language name="Français/Francés" />
+			<language name="Español" />
+			<language name="Português/Portugués" />
+			<language name="Italiano/Italiano" />
+			<language name="German/Alemán" />
+			<language name="Русский/Ruso" />
+			<language name="Türkçe/Turco" />
+	</languages>
+	<languages id="05">
+			<language name="English/Inglês" />
+			<language name="日本語/Japonês" />
+			<language name="中文/Chinês" />
+			<language name="Français/Francês" />
+			<language name="Español/Espanhol" />
+			<language name="Português" />
+			<language name="Italiano/Italiano" />
+			<language name="German/Alemão" />
+			<language name="Русский/Russo" />
+			<language name="Türkçe/Turco" />
+	</languages>
+	<languages id="06">
+			<language name="English/Inglese" />
+			<language name="日本語/Giapponese" />
+			<language name="中文/Cinese" />
+			<language name="Français/Francese" />
+			<language name="Español/Spagnolo" />
+			<language name="Português/Portoghese" />
+			<language name="Italiano" />
+			<language name="German/Tedesco" />
+			<language name="Русский/Russo" />
+			<language name="Türkçe/Turco" />
+	</languages>
+	<languages id="07">
+			<language name="English/English" />
+			<language name="日本語/Japanese" />
+			<language name="中文/Chinese" />
+			<language name="Français/French" />
+			<language name="Español/Spanish" />
+			<language name="Português/Portuguese" />
+			<language name="Italiano/Italian" />
+			<language name="German" />
+			<language name="Русский/Russian" />
+			<language name="Türkçe/Turkish" />
+	</languages>
+	<languages id="08">
+			<language name="English/Английский" />
+			<language name="日本語/Японский" />
+			<language name="中文/Китайский" />
+			<language name="Français/Французский" />
+			<language name="Español/Испанский" />
+			<language name="Português/Португальский" />
+			<language name="Italiano/Итальянский" />
+			<language name="German/Немецкий" />
+			<language name="Русский" />
+			<language name="Türkçe/Турецкий" />
+	</languages>
+	<languages id="09">
+			<language name="English/İngilizce" />
+			<language name="日本語/Japonca" />
+			<language name="中文/Çince" />
+			<language name="Français/Fransızca" />
+			<language name="Español/İspanyolca" />
+			<language name="Português/Portekizce" />
+			<language name="Italiano/İtalyanca" />
+			<language name="German/Almanca" />
+			<language name="Русский/Rusca" />
+			<language name="Türkçe" />
+	</languages>
+</input>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<screentypes id="00" adjusttype1="Brightness" adjusttype2="Contrast" adjusttype3="Back Light" adjusttype4="(Day)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="01" adjusttype1="明るさ調整" adjusttype2="コントラスト調整" adjusttype3="輝度調整" adjusttype4="(昼モード)">
+			<screen name="通常画面調整" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="02" adjusttype1="亮度调整" adjusttype2="对比度调整" adjusttype3="背光调整" adjusttype4="(日间模式)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="03" adjusttype1="Luminosité" adjusttype2="Contraste" adjusttype3="Rétro-éclairage" adjusttype4="(jour)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="04" adjusttype1="Brightness" adjusttype2="Contraste" adjusttype3="Luz trasera" adjusttype4="(Día)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="05" adjusttype1="Brilho" adjusttype2="Contraste" adjusttype3="Luz" adjusttype4="(Dia)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="06" adjusttype1="Luminosità" adjusttype2="Contrasto" adjusttype3="Luce interna" adjusttype4="(Giorno)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="07" adjusttype1="Helligkeit" adjusttype2="Kontrast" adjusttype3="Hintergrundbeleuchtung" adjusttype4="(Tag)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="08" adjusttype1="Яркость" adjusttype2="Контраст" adjusttype3="Подсветка" adjusttype4="(день)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+	<screentypes id="09" adjusttype1="Parlaklık" adjusttype2="Kontrast" adjusttype3="Arka Işıklandırma" adjusttype4="(gündüz)">
+			<screen name="Standard Screen Adjustment" />
+			<screen name="Camera Screen Adjustment" />
+	</screentypes>
+</input>

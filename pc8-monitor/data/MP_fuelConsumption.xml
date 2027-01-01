@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<fuelconsumption id="00" txtStart="Start Time" txtStop="Stop Time" txtSplit="Split Consumption" txtHours="Hours" />
+	<fuelconsumption id="01" txtStart="開始日時" txtStop="終了日時" txtSplit="スプリット燃費計測" txtHours="経過時間" />
+	<fuelconsumption id="02" txtStart="开始时间" txtStop="结束时间" txtSplit="喷射燃油量测量" txtHours="经过时间" />
+	<fuelconsumption id="03" txtStart="Début" txtStop="Fin" txtSplit="Consommatsion" txtHours="nb d'heures" />
+	<fuelconsumption id="04" txtStart="Tiempo de inicio" txtStop="Tiempo de parada" txtSplit="Dividir Consumo" txtHours="Horas" />
+	<fuelconsumption id="05" txtStart="Tempo de início" txtStop="Tempo de paragem" txtSplit="Mudar consumo" txtHours="Horas" />
+	<fuelconsumption id="06" txtStart="Inizio rilevazione" txtStop="Fine rilevazione" txtSplit="Consumo rilevato" txtHours="Ore" />
+	<fuelconsumption id="07" txtStart="Start Messung" txtStop="Stop Messung" txtSplit="Kraftstoffverbrauch" txtHours="Stunde" />
+	<fuelconsumption id="08" txtStart="Время начала" txtStop="Время завершения" txtSplit="Раздельное потребление" txtHours="Часы" />
+	<fuelconsumption id="09" txtStart="Başlangıç saati" txtStop="Durdurma saati" txtSplit="Anlık sarfiyat" txtHours="Çalışılan Saat" />
+</input>

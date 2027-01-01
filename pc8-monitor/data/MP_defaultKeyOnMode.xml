@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<keyonmodes id="00">
+			<mode name="Power Mode" />
+			<mode name="Economy Mode" />
+			<mode name="Lifting Mode" />
+			<mode name="Breaker Mode" />
+			<mode name="Attachment Mode" />
+			<mode name="Mode at Previous Key-off" />
+	</keyonmodes>
+	<keyonmodes id="01">
+			<mode name="'パワーモード" />
+			<mode name="エコノミーモード" />
+			<mode name="アームクレーン／微操作モード" />
+			<mode name="ブレーカモード" />
+			<mode name="アタッチメントモード" />
+			<mode name="前回キーオフのモード" />
+	</keyonmodes>
+	<keyonmodes id="02">
+			<mode name="快速模式" />
+			<mode name="经济模式" />
+			<mode name="斗杆吊装/微超作模式" />
+			<mode name="破碎器模式" />
+			<mode name="附属装置模式" />
+			<mode name="上次钥匙OFF时的模式" />
+	</keyonmodes>
+	<keyonmodes id="03">
+			<mode name="Mode Puissance" />
+			<mode name="Mode Economie" />
+			<mode name="Levage" />
+			<mode name="Mode Marteau" />
+			<mode name="Mode Outil" />
+			<mode name="Mode Dernier mode" />
+	</keyonmodes>
+	<keyonmodes id="04">
+			<mode name="Modo Potencia" />
+			<mode name="Modo Economy" />
+			<mode name="Modo Carga" />
+			<mode name="Modo Martillo" />
+			<mode name="Modo Implemento" />
+			<mode name="Modo según  parada anterior" />
+	</keyonmodes>
+	<keyonmodes id="05">
+			<mode name="Modalità Potência" />
+			<mode name="Modalità Economia" />
+			<mode name="Modalità Elevação" />
+			<mode name="Modalità Martelo" />
+			<mode name="Modalità Acessório" />
+			<mode name="Modo no arranque" />
+	</keyonmodes>
+	<keyonmodes id="06">
+			<mode name="Power" />
+			<mode name="Economy" />
+			<mode name="Sollevamento" />
+			<mode name="Impianto Martello" />
+			<mode name="Impianto Pinza" />
+			<mode name="Modalità arresto preced." />
+	</keyonmodes>
+	<keyonmodes id="07">
+			<mode name="Power" />
+			<mode name="Economy" />
+			<mode name="Lifting" />
+			<mode name="Hammer" />
+			<mode name="Zusatzkreis" />
+			<mode name="Betriebsart" />
+	</keyonmodes>
+	<keyonmodes id="08">
+			<mode name="Мощный" />
+			<mode name="Экономичный" />
+			<mode name="Точный" />
+			<mode name="Крановый" />
+			<mode name="Гидромолот" />
+			<mode name="Последний режим работы" />
+	</keyonmodes>
+	<keyonmodes id="09">
+			<mode name="Güc" />
+			<mode name="Ekonomi" />
+			<mode name="Kaldırma" />
+			<mode name="Kırıcı" />
+			<mode name="Ataşman" />
+			<mode name="Bir önceki kontak kapalı mod" />
+	</keyonmodes>
+</input>
