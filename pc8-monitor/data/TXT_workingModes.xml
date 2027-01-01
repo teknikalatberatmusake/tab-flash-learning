@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Interruptor del Modo de Trabajo">
+		<pageParagraph><![CDATA[Presionando el Interruptor del Modo de Trabajo hará variar entre los modos disponibles en el siguiente orden: P - E - L - B - ATT - P -...  Si el modo de martillo "B"  es seleccionado, la "Pantalla de Selección de Martillo" siempre aparece, haciendo que el operador confirme "modo B" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Modo de potencia </B><BR>Máxima producción / potencia y tiempos ciclos más rápidos]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Modo Económico</B><BR>Excelente economía de combustible]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Modo de Levante</B><BR>La presión hidráulica es incrementada en un 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Operación de Martillo</B><BR>Rpm optimo, caudal hidráulico de 1 vía (caudal simple)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Modo de Aditamentos</B><BR>Modo de potencia "P" con válvula de servicio para 2 vías (caudal doble)]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Work Mode Switch">
+		<pageParagraph><![CDATA[Pressing the work mode switch will toggle between the available working modes in this order: P - E - L - B - ATT - P - .... If "B"  breaker mode is selected, the "Breaker confirm screens" always appears, requiring the operator to confirm "B-mode" ]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_P.png'><B>P = Power mode </B><BR>Maximum production/power and fast cycle times]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_E.png'><B>E = Economy mode</B><BR>Excellent fuel economy]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_L.png'><B>L = Lifting mode</B><BR>(Hydraulic pressure is increased by 7%]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_B.png'><B>B = Breaker operation</B><BR>Optimum engine rpm, 1 way hydraulic flow (simplex flow)]]></pageParagraph>
+		<pageParagraph><![CDATA[<img src='images/icon_workmode_ATT.png'><B>ATT = Attachment mode</B><BR>"P" mode power with service valve enabled 2 ways (duplex flow)]]></pageParagraph>
+	</page>
+</input>

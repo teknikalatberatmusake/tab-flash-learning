@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Interruptor Selector de Limpiaparabrisas"> 
+		<pageParagraph><![CDATA[Al presionar el interruptor selector del limpiaparabrisas, la regulación cambia entre intermitente, prendido (on), apagado (off), intermitente y sucesivamente.]]></pageParagraph>
+		<pageParagraph><![CDATA[El icono se muestra indicando la selección actual.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Wiper Select Switch"> 
+		<pageParagraph><![CDATA[By pressing the wiper select switch, the  wiper setting is toggled between intermittent, on, off, intermittent and so on.]]></pageParagraph>
+		<pageParagraph><![CDATA[The icon is displayed indicating the current selection.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Travel speed selection button">
+		<pageParagraph><![CDATA[Pressing the speed mode button will toggle between the available speed modes in this order: Lo - Mi - Hi." ]]></pageParagraph>
+
+	</page>
+</input>

@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Maintenance Mode">   
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Maintenance Mode">   
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Maintenance Mode">   
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Maintenance Mode"> 
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Modo de Mantenimiento">  
+		<pageParagraph><![CDATA[Si el símbolo de precaución se presenta o un mantenimiento se lleva a cabo, al presionar F5 se puede determinar que mantenimiento esta a punto de llegar al intervalo y ingresar el mantenimiento que se acaba de realizar.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Estatus Normal</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Iconos en verde<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Intervalos de mantenimiento se acercan</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Iconos Amarillos<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Tiempo de Mantenimiento</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Iconos rojos<BR>]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Maintenance Mode">   
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Maintenance Mode">   
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Maintenance Mode"> 
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Maintenance Mode">  
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Maintenance Mode"> 
+		<pageParagraph><![CDATA[If the warning symbol is displayed or a maintenance has been carried out then by pressing F5 we can determine which maintenace is due and enter any maintenace which has been carried out.]]></pageParagraph>
+		<pageParagraph><![CDATA[Press <B>and hold F6 for 3 seconds</B> to CONFIRM the service action and record in the monitor panel as that <B>timer will be reset</B>.]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Normal Status</b><img src='images/icon_maintenance_green.png' align='left'><BR CLEAR='ALL'>Green icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Maintenance time is close</b><img src='images/icon_maintenance_yellow.png' align='left'><BR CLEAR='ALL'>Yellow icons<BR>]]></pageParagraph>
+		<pageParagraph><![CDATA[<b>Time for maintenance</b><img src='images/icon_maintenance_red.png'><BR CLEAR='ALL'>Red icons<BR>]]></pageParagraph>
+	</page>
+</input>

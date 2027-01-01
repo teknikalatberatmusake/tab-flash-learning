@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="Selección de Idioma">
+		<pageParagraph><![CDATA[Por favor seleccione uno de los botones que se ven abajo para seleccionar su idioma. Seleccionar un idioma implica que todo el texto a usarse en el simulador del panel monitor  sé vera en su idioma preferido.]]></pageParagraph>
+		<pageParagraph><![CDATA[Usted también podrá cambiar el idioma vía “Menú de Usuario” y “Selección de Idioma”.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="Language Selection">
+		<pageParagraph><![CDATA[Please click one of the buttons below to choose your language. Selecting a language here implies that all text used in the monitor panel simulator will be displayed in your preferred language.]]></pageParagraph>
+		<pageParagraph><![CDATA[You will still be able to change your language via "User menu" and "Language Selection".]]></pageParagraph>
+	</page>
+</input>

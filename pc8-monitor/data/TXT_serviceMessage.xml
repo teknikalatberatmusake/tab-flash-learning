@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<input>
+	<page id="00" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="01" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="02" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="03" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="04" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="05" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="06" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="07" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="08" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+	<page id="09" pageTitle="User Message">
+		<pageParagraph><![CDATA[<b>Dash 8</b> has the ability for 1 way messages to be sent to the operator for information. Only available on <b>KomTrax</b> enabled machines. Icon color will change upon first reading of each message <SAMPLES>.]]></pageParagraph>
+	</page>
+</input>
