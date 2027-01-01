@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Monitor Panel PC200-8 | HTVL</title>
+<link rel="stylesheet" href="./htvl-monitor.css">
+<script src="./ruffle/ruffle.js" defer></script>
+<script src="./htvl-monitor.js" defer></script>
+</head>
+<body>
+<main class="simulator" id="simulator" aria-label="Simulator Monitor Panel PC200-8">
+  <header class="toolbar">
+    <div class="heading"><span class="brand">HTVL / Virtual Lab</span><h1>Monitor Panel PC200-8</h1></div>
+    <div class="actions">
+      <button id="restart" type="button" title="Mulai ulang simulator">Ulangi</button>
+      <button id="fullscreen" type="button" title="Perbesar layar simulator">Layar penuh</button>
+    </div>
+  </header>
+  <section class="frame" id="frame" aria-label="Area interaktif monitor panel">
+    <div id="stage"></div>
+    <div id="loading" aria-live="polite" class="loading"><span class="spinner"></span><span id="message">Memuat monitor panel.</span><button id="retry" type="button" hidden>Coba lagi</button></div>
+  </section>
+  <footer><span id="status" role="status">Menyiapkan mesin simulator</span><span class="mobile-tip">Gunakan mode landscape untuk tampilan lebih besar.</span></footer>
+</main>
+</body>
+</html>
