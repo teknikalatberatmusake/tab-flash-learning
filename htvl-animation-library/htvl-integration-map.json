@@ -5,7 +5,7 @@
     "atp": "",
     "title": "Bearing (Bantalan)",
     "options": 1,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_bearing_element",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_bearing_element&v=3",
     "previous": {
       "linkSimulasi": "local-bearing",
       "simulators": [
@@ -14,7 +14,10 @@
           "url": "local-bearing"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Eksplorasi komponen dan latihan identifikasi bearing sebelum visual pelengkap."
   },
   {
     "id": "sub_ri_akhir",
@@ -22,11 +25,14 @@
     "atp": "4.1",
     "title": "Komponen Utama Engine",
     "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_ri_akhir",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_ri_akhir&v=3",
     "previous": {
       "linkSimulasi": null,
       "simulators": []
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Kenali mekanisme komponen engine secara konkret sebelum eksplorasi lain; jangan klaim animasi katup mencakup seluruh engine."
   },
   {
     "id": "sub_comp_kelistrikan",
@@ -34,7 +40,7 @@
     "atp": "4.5",
     "title": "Komponen Utama Sistem Kelistrikan",
     "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_comp_kelistrikan",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_comp_kelistrikan&v=3",
     "previous": {
       "linkSimulasi": "local-electro-hydraulic",
       "simulators": [
@@ -43,7 +49,10 @@
           "url": "local-electro-hydraulic"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Kenali relay, elektromagnet, indikator, dan potensiometer sebelum praktik merangkai."
   },
   {
     "id": "sub_special_tools",
@@ -51,7 +60,7 @@
     "atp": "6.2",
     "title": "Vernier Caliper",
     "options": 6,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_special_tools",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_special_tools&v=3",
     "previous": {
       "linkSimulasi": "local-vernier-caliper",
       "simulators": [
@@ -68,7 +77,10 @@
           "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/vernier-caliper-005mm.html"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Latihan membaca alat ukur sesuai ketelitian modul; animasi 0,1 mm sebagai ilustrasi, bukan pengganti 0,02 mm."
   },
   {
     "id": "sub_vernier_caliper",
@@ -76,7 +88,7 @@
     "atp": "6.3",
     "title": "Micrometer",
     "options": 3,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_vernier_caliper",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_vernier_caliper&v=3",
     "previous": {
       "linkSimulasi": "local-micrometer",
       "simulators": [
@@ -93,7 +105,10 @@
           "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/OUTSIDE%20MICROMETER%200-25mm%200.001.html"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Latihan pengukuran dan pembacaan mikrometer lebih utama daripada demonstrasi saja."
   },
   {
     "id": "sub_pressure_gauge",
@@ -101,7 +116,7 @@
     "atp": "7.1",
     "title": "Prinsip Dasar Pengukuran dengan Multitester",
     "options": 2,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pressure_gauge",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pressure_gauge&v=3",
     "previous": {
       "linkSimulasi": "local-multimeter-master",
       "simulators": [
@@ -110,7 +125,10 @@
           "url": "local-multimeter-master"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Identifikasi fungsi alat ukur dan setting pengukuran interaktif sebelum demonstrasi AVO analog."
   },
   {
     "id": "sub_multitester",
@@ -118,7 +136,7 @@
     "atp": "7.2",
     "title": "Mengukur Tegangan, Arus, dan Hambatan",
     "options": 2,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_multitester",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_multitester&v=3",
     "previous": {
       "linkSimulasi": "local-multimeter-master",
       "simulators": [
@@ -127,7 +145,10 @@
           "url": "local-multimeter-master"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Praktik pengukuran tegangan, arus, hambatan dan evaluasi pembacaan."
   },
   {
     "id": "sub_eng_basic",
@@ -135,7 +156,7 @@
     "atp": "3.1",
     "title": "3.1 Dasar & Prinsip Kerja Diesel Engine",
     "options": 8,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_basic",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_basic&v=3",
     "previous": {
       "linkSimulasi": "local-diesel-engine-master",
       "simulators": [
@@ -144,7 +165,10 @@
           "url": "local-diesel-engine-master"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Latihan siklus diesel empat langkah dan eksplorasi 3D, visual asli sebagai penguatan."
   },
   {
     "id": "sub_eng_comp",
@@ -152,7 +176,7 @@
     "atp": "3.2",
     "title": "3.2 Komponen Utama Engine",
     "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_comp",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_comp&v=3",
     "previous": {
       "linkSimulasi": "local-engine-comp-1",
       "simulators": [
@@ -169,7 +193,10 @@
           "url": "local-engine-comp-3"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Eksplorasi komponen engine secara menyeluruh; pertahankan semua tiga opsi komponen lama."
   },
   {
     "id": "sub_eng_cooling",
@@ -177,7 +204,7 @@
     "atp": "3.3",
     "title": "3.3 Cooling System",
     "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_cooling",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_cooling&v=3",
     "previous": {
       "linkSimulasi": "local-cooling-system",
       "simulators": [
@@ -186,7 +213,10 @@
           "url": "local-cooling-system"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Aliran sistem dan hubungan komponen, kemudian animasi water pump dan radiator cap."
   },
   {
     "id": "sub_eng_lubrication",
@@ -194,7 +224,7 @@
     "atp": "3.4",
     "title": "3.4 Lubricating System",
     "options": 1,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_lubrication",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_lubrication&v=3",
     "previous": {
       "linkSimulasi": "local-lubrication-system",
       "simulators": [
@@ -203,7 +233,10 @@
           "url": "local-lubrication-system"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Konsep sirkulasi dan tekanan oli, lalu contoh sirkuit 6D170."
   },
   {
     "id": "sub_eng_fuel",
@@ -211,7 +244,7 @@
     "atp": "3.5",
     "title": "3.5 Fuel System",
     "options": 18,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_fuel",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_fuel&v=3",
     "previous": {
       "linkSimulasi": "local-fuel-system",
       "simulators": [
@@ -220,7 +253,10 @@
           "url": "local-fuel-system"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Sistem bahan bakar secara utuh dulu, kemudian variasi feed pump dan injektor."
   },
   {
     "id": "sub_el_prinsip",
@@ -228,7 +264,7 @@
     "atp": "4.1",
     "title": "4.1 Prinsip Dasar Kelistrikan",
     "options": 19,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_prinsip",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_prinsip&v=3",
     "previous": {
       "linkSimulasi": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html",
       "simulators": [
@@ -241,7 +277,10 @@
           "url": "local-basic-electrical"
         }
       ]
-    }
+    },
+    "recommendedFirst": "existing",
+    "recommendedExistingUrl": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html",
+    "learningReason": "Latihan rangkaian DC dengan PhET sebelum variasi animasi medan dan komponen."
   },
   {
     "id": "sub_el_electro",
@@ -249,7 +288,7 @@
     "atp": "4.2",
     "title": "4.2 Komponen Dasar Elektronika",
     "options": 9,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_electro",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_electro&v=3",
     "previous": {
       "linkSimulasi": "local-electronic-components",
       "simulators": [
@@ -258,7 +297,10 @@
           "url": "local-electronic-components"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Eksperimen fungsi komponen elektronik, lanjut animasi individu."
   },
   {
     "id": "sub_el_starting",
@@ -266,7 +308,7 @@
     "atp": "4.4",
     "title": "4.4 Starting System",
     "options": 9,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_starting",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_starting&v=3",
     "previous": {
       "linkSimulasi": "local-starting-lab",
       "simulators": [
@@ -275,7 +317,10 @@
           "url": "local-starting-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Urutan prinsip starting, motor, switch, safety relay dan rangkaian sumber training; lanjut praktik HTVL."
   },
   {
     "id": "sub_pt_clutch",
@@ -283,7 +328,7 @@
     "atp": "6.1",
     "title": "6.1 Clutch (Kopling)",
     "options": 5,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_clutch",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_clutch&v=3",
     "previous": {
       "linkSimulasi": "local-main-clutch-lab",
       "simulators": [
@@ -292,19 +337,25 @@
           "url": "local-main-clutch-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Eksplorasi mekanisme engagement/disengagement dan latihan diagnosis; lanjut ilustrasi mekanik asli."
   },
   {
     "id": "sub_pt_transmission",
     "grade": "KELAS XI",
     "atp": "6.2",
     "title": "6.2 Transmisi",
-    "options": 12,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_transmission",
+    "options": 11,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_transmission&v=3",
     "previous": {
       "linkSimulasi": null,
       "simulators": []
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Dasar aliran tenaga, perpindahan gigi, synchromesh dan planetary sebagai urutan awal; jika simulator HTVL terbaru terbukti lebih lengkap dan tepat, letakkan di urutan pertama."
   },
   {
     "id": "sub_pt_differential",
@@ -312,7 +363,7 @@
     "atp": "6.3",
     "title": "6.3 Differential",
     "options": 11,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_differential",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_differential&v=3",
     "previous": {
       "linkSimulasi": "local-differential-lab",
       "simulators": [
@@ -321,7 +372,10 @@
           "url": "local-differential-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Latihan kondisi lurus dan berbelok, eksplorasi 3D; lanjut jenis inter-wheel/inter-axle asli."
   },
   {
     "id": "sub_pt_steering_wheel",
@@ -329,11 +383,14 @@
     "atp": "6.4",
     "title": "6.4 Steering System",
     "options": 20,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_steering_wheel",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_steering_wheel&v=3",
     "previous": {
       "linkSimulasi": "local-steering-valve",
       "simulators": []
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Cakupan mekanisme steering, gearbox dan sirkuit unit lebih relevan daripada fallback valve generik; lanjut praktik HTVL."
   },
   {
     "id": "sub_pt_axle_shaft",
@@ -341,11 +398,14 @@
     "atp": "6.5",
     "title": "6.5 Axle Shaft",
     "options": 3,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_axle_shaft",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_axle_shaft&v=3",
     "previous": {
       "linkSimulasi": null,
       "simulators": []
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Visual distribusi putaran ke axle; bukan pengganti pemeriksaan atau overhaul."
   },
   {
     "id": "sub_pt_brake",
@@ -353,7 +413,7 @@
     "atp": "6.7",
     "title": "6.7 Brake System",
     "options": 26,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_brake",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_brake&v=3",
     "previous": {
       "linkSimulasi": "local-brake-system-lab",
       "simulators": [
@@ -362,7 +422,10 @@
           "url": "local-brake-system-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Utamakan brake system wheel machine sesuai subbab; animasi dozer dan sistem lain hanya ilustrasi pendukung."
   },
   {
     "id": "sub_pt_wheel_tire",
@@ -370,11 +433,14 @@
     "atp": "6.8",
     "title": "6.8 Wheel and Tire",
     "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_wheel_tire",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_wheel_tire&v=3",
     "previous": {
       "linkSimulasi": null,
       "simulators": []
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Pengenalan struktur, ukuran, kode dan kontak ban."
   },
   {
     "id": "sub_hyd_prinsip",
@@ -382,7 +448,7 @@
     "atp": "5.1",
     "title": "5.1 Prinsip Dasar Sistem Hidrolik",
     "options": 5,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_prinsip",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_prinsip&v=3",
     "previous": {
       "linkSimulasi": "local-hydraulic-fundamentals-lab",
       "simulators": [
@@ -391,15 +457,18 @@
           "url": "local-hydraulic-fundamentals-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Eksperimen dasar tekanan/aliran sebelum contoh open/closed center."
   },
   {
     "id": "sub_hyd_pump",
     "grade": "KELAS XII",
     "atp": "5.3",
     "title": "5.3 Hydraulic Pump",
-    "options": 21,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_pump",
+    "options": 13,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_pump&v=3",
     "previous": {
       "linkSimulasi": "local-hydraulic-pump-lab",
       "simulators": [
@@ -408,15 +477,18 @@
           "url": "local-hydraulic-pump-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Pengenalan klasifikasi dan prinsip displacement, lalu animasi pompa asli dan video terpisah."
   },
   {
     "id": "sub_hyd_valves",
     "grade": "KELAS XII",
     "atp": "5.4",
     "title": "5.4 Control Valve",
-    "options": 15,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_valves",
+    "options": 13,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_valves&v=3",
     "previous": {
       "linkSimulasi": "local-control-valve-lab",
       "simulators": [
@@ -425,15 +497,18 @@
           "url": "local-control-valve-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Rujukan gerak valve dan sirkuit asli (check, relief, pilot, PPC); lanjut eksplorasi 3D HTVL yang tepat."
   },
   {
     "id": "sub_hyd_motor",
     "grade": "KELAS XII",
     "atp": "5.5",
     "title": "5.5 Hydraulic Motor",
-    "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_motor",
+    "options": 1,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_motor&v=3",
     "previous": {
       "linkSimulasi": "local-hydraulic-motor-lab",
       "simulators": [
@@ -442,15 +517,18 @@
           "url": "local-hydraulic-motor-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Eksperimen hubungan aliran, putaran dan torsi, lalu contoh piston motor PC200-7."
   },
   {
     "id": "sub_hyd_cylinder",
     "grade": "KELAS XII",
     "atp": "5.6",
     "title": "5.6 Hydraulic Cylinder",
-    "options": 6,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_cylinder",
+    "options": 2,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_cylinder&v=3",
     "previous": {
       "linkSimulasi": "local-hydraulic-cylinder-lab",
       "simulators": [
@@ -459,7 +537,10 @@
           "url": "local-hydraulic-cylinder-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Latihan gerak aktuator, port dan aliran; animasi hoist HD785 sebagai contoh, video silinder sendiri."
   },
   {
     "id": "sub_hyd_diagram",
@@ -467,7 +548,7 @@
     "atp": "5.7",
     "title": "5.7 Diagram Sirkuit Hidrolik",
     "options": 9,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_diagram",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_diagram&v=3",
     "previous": {
       "linkSimulasi": "https://miguelcr85.github.io/Hyd-Simu/",
       "simulators": [
@@ -480,7 +561,10 @@
           "url": "local-electro-hydraulic"
         }
       ]
-    }
+    },
+    "recommendedFirst": "existing",
+    "recommendedExistingUrl": "https://miguelcr85.github.io/Hyd-Simu/",
+    "learningReason": "Hyd-Simu untuk merakit dan menguji sirkuit; HTVL dan animasi OEM sebagai latihan/contoh lanjutan."
   },
   {
     "id": "sub_eng_cri",
@@ -488,19 +572,22 @@
     "atp": "3.7",
     "title": "3.7 Common Rail Injection (CRI)",
     "options": 7,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_cri",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_cri&v=3",
     "previous": {
       "linkSimulasi": null,
       "simulators": []
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Aliran common rail dan injektor asli sebelum fungsi flow damper/pressure limiter."
   },
   {
     "id": "sub_pt_torque",
     "grade": "KELAS XII",
     "atp": "6.11",
     "title": "6.11 Torqflow Drive System",
-    "options": 7,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_torque",
+    "options": 6,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_torque&v=3",
     "previous": {
       "linkSimulasi": "https://mechsimulator.com/tools/planetary-gear/",
       "simulators": [
@@ -513,7 +600,10 @@
           "url": "https://mechsimulator.com/tools/gear-trains/"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Pelajari planetary, free wheel dan ECMV pada torqflow, lalu simulator gear umum untuk latihan."
   },
   {
     "id": "sub_el_mekatronika",
@@ -521,7 +611,7 @@
     "atp": "4.6",
     "title": "4.6 Sistem Kontrol Elektrik & Elektronik",
     "options": 6,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_mekatronika",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_mekatronika&v=3",
     "previous": {
       "linkSimulasi": "local-electro-hydraulic",
       "simulators": [
@@ -530,7 +620,10 @@
           "url": "local-electro-hydraulic"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Contoh kontrol elektronik nyata seperti EDC/ECMV, kemudian simulator rangkaian yang sesuai."
   },
   {
     "id": "sub_el_lightning",
@@ -538,7 +631,7 @@
     "atp": "4.9",
     "title": "4.9 Sistem Penerangan (Lightning System)",
     "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_lightning",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_lightning&v=3",
     "previous": {
       "linkSimulasi": "local-electro-hydraulic",
       "simulators": [
@@ -547,7 +640,10 @@
           "url": "local-electro-hydraulic"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Fokus flasher, dimmer dan saklar lampu, lalu praktik rangkaian HTVL."
   },
   {
     "id": "sub_el_wiring_diagram",
@@ -555,7 +651,7 @@
     "atp": "4.10",
     "title": "4.10 Electric Wiring Diagram",
     "options": 4,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_wiring_diagram",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_wiring_diagram&v=3",
     "previous": {
       "linkSimulasi": "local-electro-hydraulic",
       "simulators": [
@@ -564,7 +660,10 @@
           "url": "local-electro-hydraulic"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Simbol dan rangkaian asli sebelum praktik pembacaan/penyusunan wiring."
   },
   {
     "id": "sub_el_charging",
@@ -572,7 +671,7 @@
     "atp": "4.5",
     "title": "4.5 Charging System",
     "options": 3,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_charging",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_charging&v=3",
     "previous": {
       "linkSimulasi": "local-charging-lab",
       "simulators": [
@@ -581,7 +680,10 @@
           "url": "local-charging-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Prinsip charging dan rangkaian alternator sumber training, lanjut latihan interaktif HTVL."
   },
   {
     "id": "sub_el_battery",
@@ -589,7 +691,7 @@
     "atp": "4.3",
     "title": "4.3 Baterai (Aki) Alat Berat",
     "options": 2,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_battery",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_battery&v=3",
     "previous": {
       "linkSimulasi": "local-battery-lab",
       "simulators": [
@@ -598,7 +700,10 @@
           "url": "local-battery-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Struktur baterai, tegangan dan hubungan seri/paralel secara interaktif."
   },
   {
     "id": "sub_electric_wiring_x",
@@ -606,7 +711,7 @@
     "atp": "1.3",
     "title": "Gambar Simbol Elektrik",
     "options": 1,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_electric_wiring_x",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_electric_wiring_x&v=3",
     "previous": {
       "linkSimulasi": "local-electro-hydraulic",
       "simulators": [
@@ -615,7 +720,10 @@
           "url": "local-electro-hydraulic"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Pahami simbol rangkaian listrik dasar terlebih dahulu; fallback elektro-hidrolik generik menjadi pelengkap."
   },
   {
     "id": "sub_el_preheating",
@@ -623,7 +731,7 @@
     "atp": "4.8",
     "title": "4.8 Pre-Heating System",
     "options": 2,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_preheating",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_preheating&v=3",
     "previous": {
       "linkSimulasi": "local-electro-hydraulic",
       "simulators": [
@@ -632,7 +740,10 @@
           "url": "local-electro-hydraulic"
         }
       ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Sirkuit preheating langsung relevan dengan TP; simulator listrik umum hanya pendukung."
   },
   {
     "id": "sub_pt_undercarriage",
@@ -640,7 +751,7 @@
     "atp": "6.14",
     "title": "6.14 Undercarriage",
     "options": 3,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_undercarriage",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_undercarriage&v=3",
     "previous": {
       "linkSimulasi": "local-undercarriage-3d-lab",
       "simulators": [
@@ -649,7 +760,10 @@
           "url": "local-undercarriage-3d-lab"
         }
       ]
-    }
+    },
+    "recommendedFirst": "htvl",
+    "recommendedExistingUrl": null,
+    "learningReason": "Eksplorasi struktur dan kerja undercarriage, lalu contoh pengukuran bushing/sprocket."
   },
   {
     "id": "sub_pt_torque_converter",
@@ -657,27 +771,13 @@
     "atp": "6.10",
     "title": "6.10 Torque Converter",
     "options": 1,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_torque_converter",
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_torque_converter&v=3",
     "previous": {
       "linkSimulasi": null,
       "simulators": []
-    }
-  },
-  {
-    "id": "sub_hyd_tank",
-    "grade": "KELAS XII",
-    "atp": "5.2",
-    "title": "5.2 Hydraulic Tank",
-    "options": 1,
-    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_tank",
-    "previous": {
-      "linkSimulasi": "local-hydraulic-tank-lab",
-      "simulators": [
-        {
-          "label": "HeavyTech Hydraulic Tank & Oil Cooler Virtual Lab (3D Interaktif)",
-          "url": "local-hydraulic-tank-lab"
-        }
-      ]
-    }
+    },
+    "recommendedFirst": "original",
+    "recommendedExistingUrl": null,
+    "learningReason": "Free wheel sprag sebagai mekanisme pendukung torque converter, bukan penjelasan penuh seluruh converter; jika ada simulator lengkap yang tepat, dahulukan."
   }
 ]

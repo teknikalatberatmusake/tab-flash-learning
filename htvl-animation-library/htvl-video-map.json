@@ -1,0 +1,391 @@
+{
+  "version": 3,
+  "media": {
+    "btc-video-4a03900a64d5": {
+      "file": "packs/btc-video-4a03900a64d5.mp4",
+      "length": 4116690,
+      "type": "mp4",
+      "w": 640,
+      "h": 480,
+      "sha256": "dccfe313911b8204f49234dd99e05885c4c6ecbda4a963d9b7b632600eaafd85",
+      "source": "BTC: HYDRAULIC SYSTEM/A4VG Disassembly.wmv",
+      "originalSha256": "4a03900a64d5f4c80b36a1bb2ed4d20692a9a81f23bebe265b7a9742b465312c",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-4a03900a64d5.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-b6508b09de37": {
+      "file": "packs/btc-video-b6508b09de37.mp4",
+      "length": 3115491,
+      "type": "mp4",
+      "w": 640,
+      "h": 480,
+      "sha256": "f53fcc03151a5b3d9516a20c42485f80c2d60ab499f0dce6dd66fc2ef2bba849",
+      "source": "BTC: HYDRAULIC SYSTEM/A4VG Function.wmv",
+      "originalSha256": "b6508b09de37a2be9a63def229ff2fa1e3661ae3320a0c89c7b5618de73fc345",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-b6508b09de37.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-cf8dc3edc580": {
+      "file": "packs/btc-video-cf8dc3edc580.mp4",
+      "length": 1391270,
+      "type": "mp4",
+      "w": 480,
+      "h": 360,
+      "sha256": "9e87e00963e2ddf9bb9e5410aa9708b509c324192fd55cbf629176bf7d38f553",
+      "source": "BTC: HYDRAULIC SYSTEM/animasi gear pump.mp4",
+      "originalSha256": "cf8dc3edc580bdce5cbc6be84a3a985ed9b4682c3720b95c0c622b8809576e84",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-cf8dc3edc580.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-d10f88161986": {
+      "file": "packs/btc-video-d10f88161986.mp4",
+      "length": 61845,
+      "type": "mp4",
+      "w": 320,
+      "h": 240,
+      "sha256": "9960de4c8a763d89fef92f72bf1ec711b3feba97afd205dfd8e6d289d5c531a3",
+      "source": "BTC: HYDRAULIC SYSTEM/Bypass valve of filter.avi",
+      "originalSha256": "d10f881619869bed1cbb154b7cc67ea430b853cfa82d155935c5cc181111dc3c",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-d10f88161986.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-83df9f095cec": {
+      "file": "packs/btc-video-83df9f095cec.mp4",
+      "length": 30094,
+      "type": "mp4",
+      "w": 276,
+      "h": 184,
+      "sha256": "9075f2c1bfd8fe749b3d9397d5d2c7b10acc29b9f72b68d284e1a8a3216cd3b1",
+      "source": "BTC: HYDRAULIC SYSTEM/Cushion cylinder.avi",
+      "originalSha256": "83df9f095cec1be1396d88dfd0ee4d5c2281f39252705b1ae451dd978e182f60",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-83df9f095cec.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-72260db13ceb": {
+      "file": "packs/btc-video-72260db13ceb.mp4",
+      "length": 28698,
+      "type": "mp4",
+      "w": 320,
+      "h": 240,
+      "sha256": "c4c61b6d98df12792f57ef0e49b0da604f8cfa5a42330cbb0267a5df270e18df",
+      "source": "BTC: HYDRAULIC SYSTEM/Double Acting Cyld.AVI",
+      "originalSha256": "72260db13ceb2d6e7d616efad3146c1341bd44a9c2dfb57e938823cafdcf6ccd",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-72260db13ceb.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-432c6fb7b661": {
+      "file": "packs/btc-video-432c6fb7b661.mp4",
+      "length": 17666,
+      "type": "mp4",
+      "w": 316,
+      "h": 184,
+      "sha256": "85cc33112910c9ae45414c5677b514a933841097029c9dc8d727a8cb857b85f5",
+      "source": "BTC: HYDRAULIC SYSTEM/Double acting telescoping cylinder.avi",
+      "originalSha256": "432c6fb7b661d191e64df2d7dac3f5fc4bc4821a2336d7617bd34e367ebdb8fb",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-432c6fb7b661.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-19bbffcb8719": {
+      "file": "packs/btc-video-19bbffcb8719.mp4",
+      "length": 225814,
+      "type": "mp4",
+      "w": 464,
+      "h": 316,
+      "sha256": "1776773651c56ec6d789e9ea61621fa8d4bbbb17a75b3c48cfd012499bcdb469",
+      "source": "BTC: HYDRAULIC SYSTEM/Gear pump and motor 1.avi",
+      "originalSha256": "19bbffcb871938c85b0c3e5f5c51e604860366e16d2f9a13ee994654fe68995b",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-19bbffcb8719.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-0dce9e94120b": {
+      "file": "packs/btc-video-0dce9e94120b.mp4",
+      "length": 425219,
+      "type": "mp4",
+      "w": 464,
+      "h": 316,
+      "sha256": "bf1153834064809ae31a0fffb7bd1e63eb9fffc56f7e8cbcfe8ff9e2565b1422",
+      "source": "BTC: HYDRAULIC SYSTEM/Gear pump and motor.avi",
+      "originalSha256": "0dce9e94120b67712c572eae70cb8bcc7dc5d4d478450c2eaa0754d486a6b1be",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-0dce9e94120b.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-2348904a7b42": {
+      "file": "packs/btc-video-2348904a7b42.mp4",
+      "length": 815150,
+      "type": "mp4",
+      "w": 320,
+      "h": 240,
+      "sha256": "c02d576a4bdbafc0c541a653349c9fc249b5d1d5c27ed58c606b7673b69776f6",
+      "source": "BTC: HYDRAULIC SYSTEM/gear pumps.flv",
+      "originalSha256": "2348904a7b42da7b42f3631617522809957e6bf7ac0ffde1d418afa6f51ebe7a",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-2348904a7b42.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-a2080f03a429": {
+      "file": "packs/btc-video-a2080f03a429.mp4",
+      "length": 288701,
+      "type": "mp4",
+      "w": 352,
+      "h": 240,
+      "sha256": "915a0ef57ee6e57d05f7eeef844af7f0d9cb133dc730ac1800414b42a0536c02",
+      "source": "BTC: HYDRAULIC SYSTEM/HYD556 vane pump.AVI",
+      "originalSha256": "a2080f03a42909fceba84aa9cde0ddac814e65e95df69a6df07a8ba31a65973f",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-a2080f03a429.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-90458d16867f": {
+      "file": "packs/btc-video-90458d16867f.mp4",
+      "length": 1631813,
+      "type": "mp4",
+      "w": 480,
+      "h": 360,
+      "sha256": "8894090673bab5e86b7f2c699548bf502ab30f4de97ad55b5ddcac5300ff093f",
+      "source": "BTC: HYDRAULIC SYSTEM/hydraulic motor type piston.mp4",
+      "originalSha256": "90458d16867f8cd3e9e1ccf1160ebacbb725299763a755cd56225ca39d5c6bbe",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-90458d16867f.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-77eef807b6f1": {
+      "file": "packs/btc-video-77eef807b6f1.mp4",
+      "length": 217962,
+      "type": "mp4",
+      "w": 578,
+      "h": 348,
+      "sha256": "ae22526c4eb3235f5b4d3864fe89887f5fed852d0e960f2b9bd91cc389412eda",
+      "source": "BTC: HYDRAULIC SYSTEM/piston pump.wmv",
+      "originalSha256": "77eef807b6f10fe6808545bb8c617d35e650484adb198a5fad81324aa97640b8",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-77eef807b6f1.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-b74eeb753eb5": {
+      "file": "packs/btc-video-b74eeb753eb5.mp4",
+      "length": 46630,
+      "type": "mp4",
+      "w": 320,
+      "h": 240,
+      "sha256": "35e85817e24570fc8e48e8b5829b55086ed41106b016c779ac0d26a0acd61a91",
+      "source": "BTC: HYDRAULIC SYSTEM/Quick drop valve.avi",
+      "originalSha256": "b74eeb753eb53f08bc49ae51de1837c17cdf47aa2f9ebae1242fa7e86196f134",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-b74eeb753eb5.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-a478a83b49a2": {
+      "file": "packs/btc-video-a478a83b49a2.mp4",
+      "length": 16302,
+      "type": "mp4",
+      "w": 316,
+      "h": 184,
+      "sha256": "50442d737f3e65859db0e1e1ab3dcc59dd889cb905e8ce39bb326ad2c93f25fd",
+      "source": "BTC: HYDRAULIC SYSTEM/Single acting cylinder.avi",
+      "originalSha256": "a478a83b49a27e9b6c13456a1652ced935e160c27f30fb5e9fad9edcc9c8f614",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-a478a83b49a2.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    },
+    "btc-video-ec43dd65c853": {
+      "file": "packs/btc-video-ec43dd65c853.mp4",
+      "length": 1771102,
+      "type": "mp4",
+      "w": 720,
+      "h": 406,
+      "sha256": "29cf763f00248798facb76da7832c9ce30064a5bc46c604b9c96274a12dca15d",
+      "source": "BTC: TORQUE DRIVE SYSTEM/transmision 2 inputan searah sun dan carier.swf",
+      "originalSha256": "ec43dd65c85347303b9dbb13e5c1c9dbd100f74cea2e3bf9e5349210d972c370",
+      "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-ec43dd65c853.mp4",
+      "mime": "video/mp4",
+      "audio": false
+    }
+  },
+  "topics": {
+    "sub_pt_transmission": {
+      "title": "6.2 Transmisi",
+      "grade": "KELAS XI",
+      "subject": "Powertrain & Undercarriage Alat Berat",
+      "parentMaterialId": "mat_powertrain",
+      "items": [
+        {
+          "id": "btc-video-ec43dd65c853",
+          "label": "Transmisi planetary dua input searah",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-ec43dd65c853.mp4",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    "sub_hyd_pump": {
+      "title": "5.3 Hydraulic Pump",
+      "grade": "KELAS XII",
+      "subject": "Sistem Hidrolik Alat Berat",
+      "parentMaterialId": "mat_hydraulic",
+      "items": [
+        {
+          "id": "btc-video-cf8dc3edc580",
+          "label": "Animasi gear pump",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-cf8dc3edc580.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-2348904a7b42",
+          "label": "Gear pumps",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-2348904a7b42.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-a2080f03a429",
+          "label": "Vane pump",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-a2080f03a429.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-77eef807b6f1",
+          "label": "Piston pump",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-77eef807b6f1.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-19bbffcb8719",
+          "label": "Gear pump dan motor 1",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-19bbffcb8719.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-0dce9e94120b",
+          "label": "Gear pump dan motor 2",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-0dce9e94120b.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-b6508b09de37",
+          "label": "Fungsi pompa A4VG",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-b6508b09de37.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-4a03900a64d5",
+          "label": "Pembongkaran pompa A4VG",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-4a03900a64d5.mp4",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    "sub_hyd_valves": {
+      "title": "5.4 Control Valve",
+      "grade": "KELAS XII",
+      "subject": "Sistem Hidrolik Alat Berat",
+      "parentMaterialId": "mat_hydraulic",
+      "items": [
+        {
+          "id": "btc-video-d10f88161986",
+          "label": "Bypass valve filter",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-d10f88161986.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-b74eeb753eb5",
+          "label": "Quick drop valve",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-b74eeb753eb5.mp4",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    "sub_hyd_motor": {
+      "title": "5.5 Hydraulic Motor",
+      "grade": "KELAS XII",
+      "subject": "Sistem Hidrolik Alat Berat",
+      "parentMaterialId": "mat_hydraulic",
+      "items": [
+        {
+          "id": "btc-video-19bbffcb8719",
+          "label": "Gear pump dan motor 1",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-19bbffcb8719.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-0dce9e94120b",
+          "label": "Gear pump dan motor 2",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-0dce9e94120b.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-90458d16867f",
+          "label": "Hydraulic piston motor",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-90458d16867f.mp4",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    "sub_hyd_cylinder": {
+      "title": "5.6 Hydraulic Cylinder",
+      "grade": "KELAS XII",
+      "subject": "Sistem Hidrolik Alat Berat",
+      "parentMaterialId": "mat_hydraulic",
+      "items": [
+        {
+          "id": "btc-video-a478a83b49a2",
+          "label": "Single acting cylinder",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-a478a83b49a2.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-72260db13ceb",
+          "label": "Double acting cylinder",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-72260db13ceb.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-432c6fb7b661",
+          "label": "Double acting telescoping cylinder",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-432c6fb7b661.mp4",
+          "mime": "video/mp4"
+        },
+        {
+          "id": "btc-video-83df9f095cec",
+          "label": "Cushion cylinder",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-83df9f095cec.mp4",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    "sub_pt_torque": {
+      "title": "6.11 Torqflow Drive System",
+      "grade": "KELAS XII",
+      "subject": "Powertrain & Undercarriage Alat Berat",
+      "parentMaterialId": "mat_powertrain_xii",
+      "items": [
+        {
+          "id": "btc-video-ec43dd65c853",
+          "label": "Transmisi planetary dua input searah",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-ec43dd65c853.mp4",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    "sub_hyd_tank": {
+      "title": "5.2 Hydraulic Tank",
+      "grade": "KELAS XII",
+      "subject": "Sistem Hidrolik Alat Berat",
+      "parentMaterialId": "mat_hydraulic",
+      "items": [
+        {
+          "id": "btc-video-d10f88161986",
+          "label": "Bypass valve filter",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/packs/btc-video-d10f88161986.mp4",
+          "mime": "video/mp4"
+        }
+      ]
+    }
+  }
+}
