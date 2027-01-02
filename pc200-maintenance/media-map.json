@@ -72,7 +72,12 @@
   {
     "url": "2.WR/2.WR/SVC.WR.1.flv",
     "file": "SVC.WR.1.mp4",
-    "bytes": 322136184
+    "bytes": 322136184,
+    "parts": [
+      "SVC.WR.1.mp4.part1.bin",
+      "SVC.WR.1.mp4.part2.bin",
+      "SVC.WR.1.mp4.part3.bin"
+    ]
   },
   {
     "url": "2.WR/2.WR/SVC.WR.11.flv",
@@ -102,7 +107,11 @@
   {
     "url": "3.PS/INT250/INT.250.1.flv",
     "file": "INT.250.1.mp4",
-    "bytes": 312169538
+    "bytes": 312169538,
+    "parts": [
+      "INT.250.1.mp4.part1.bin",
+      "INT.250.1.mp4.part2.bin"
+    ]
   },
   {
     "url": "3.PS/INT500/INT.500.1.flv",
@@ -142,7 +151,11 @@
   {
     "url": "3.PS/PS 250/PS.250.1.flv",
     "file": "PS.250.1.mp4",
-    "bytes": 312173027
+    "bytes": 312173027,
+    "parts": [
+      "PS.250.1.mp4.part1.bin",
+      "PS.250.1.mp4.part2.bin"
+    ]
   },
   {
     "url": "3.PS/PS 250/PS.250.2.flv",
