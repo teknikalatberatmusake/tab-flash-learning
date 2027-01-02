@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>HTVL · Pemutar Animasi Teknik V4</title>
+<link rel="stylesheet" href="./preview-v4.css?v=1">
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={autoplay:"on",quality:"high",unmuteOverlay:"hidden",allowScriptAccess:false,allowNetworking:"none",splashScreen:false,letterbox:"on",warnOnUnsupportedContent:true,logLevel:"error"};</script>
+<script src="../pc8-monitor/ruffle/ruffle.js" defer></script>
+<script src="./preview-v4.js?v=1" defer></script>
+</head>
+<body>
+<main id="app" aria-label="Pemutar animasi teknik HTVL">
+  <header class="top">
+    <div class="heading"><p class="brand">HTVL · ANIMASI TEKNIK</p><h1 id="heading">Menyiapkan materi…</h1></div>
+    <div class="actions"><button id="focus" type="button" aria-pressed="false" title="Perbesar ruang animasi">Mode fokus</button><button id="full" type="button" title="Layar penuh">Layar penuh ↗</button></div>
+  </header>
+  <section class="catalog" id="catalog" hidden><label for="topicSelect">Subbab</label><select id="topicSelect"></select></section>
+  <section class="chooser" id="selector" hidden aria-label="Pilih animasi">
+    <div class="choice-row"><button id="prev" type="button" aria-label="Animasi sebelumnya" title="Animasi sebelumnya">‹</button><label class="choice-label" for="itemSelect"><span id="count">Pilihan animasi</span><select id="itemSelect" aria-label="Pilih animasi"></select></label><button id="next" type="button" aria-label="Animasi berikutnya" title="Animasi berikutnya">›</button></div>
+    <div class="chips" id="chips" role="group" aria-label="Pilihan animasi lainnya"></div>
+  </section>
+  <section class="stage-shell" aria-label="Penampil animasi">
+    <div class="stage-tools">
+      <div class="button-group"><button id="pause" type="button" disabled>Jeda</button><button id="reload" type="button" disabled title="Mulai dari awal">Ulangi</button></div>
+      <div class="button-group zoom"><button id="zoomOut" type="button" aria-label="Perkecil detail" disabled>−</button><button id="zoomReset" type="button" aria-label="Sesuaikan ke layar" disabled>100%</button><button id="zoomIn" type="button" aria-label="Perbesar detail" disabled>+</button><button id="pan" type="button" aria-pressed="false" title="Geser tampilan ketika diperbesar" disabled>Geser</button></div>
+      <label class="quality" for="quality"><span>Kualitas</span><select id="quality" title="Kualitas gambar vektor; perubahan memulai ulang animasi"><option value="high">Tinggi</option><option value="low">Hemat</option></select></label>
+    </div>
+    <div class="viewer" id="viewer">
+      <div class="viewport" id="viewport" tabindex="0" aria-label="Area animasi, dapat digeser saat diperbesar">
+        <div class="canvas-space" id="canvasSpace"><div id="screen" class="screen"></div></div>
+      </div>
+      <div id="panLayer" class="pan-layer" hidden tabindex="-1" aria-label="Mode menggeser area animasi"></div>
+      <div class="overlay" id="overlay"><div class="overlay-content"><div class="spinner" id="spinner" aria-hidden="true"></div><p id="message">Memuat koleksi animasi…</p><button id="retry" type="button" hidden>Coba lagi</button></div></div>
+    </div>
+    <div class="stage-caption"><strong id="current">Animasi teknik</strong><span id="status" role="status" aria-live="polite">Menyiapkan materi…</span></div>
+  </section>
+  <footer><span id="source" title="Nama file sumber">Sumber asli tetap dipertahankan</span><a href="./" id="oldVersion">Pemutar standar</a></footer>
+</main>
+</body>
+</html>
