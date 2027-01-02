@@ -1,0 +1,569 @@
+[
+  {
+    "id": "sub_bearing_element",
+    "grade": "KELAS X",
+    "atp": "",
+    "title": "Bearing (Bantalan)",
+    "options": 1,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_bearing_element",
+    "previous": {
+      "linkSimulasi": "local-bearing",
+      "simulators": [
+        {
+          "label": "HeavyTech Bearing Lab (Interaktif)",
+          "url": "local-bearing"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_ri_akhir",
+    "grade": "KELAS X",
+    "atp": "4.1",
+    "title": "Komponen Utama Engine",
+    "options": 4,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_ri_akhir",
+    "previous": {
+      "linkSimulasi": null,
+      "simulators": []
+    }
+  },
+  {
+    "id": "sub_comp_kelistrikan",
+    "grade": "KELAS X",
+    "atp": "4.5",
+    "title": "Komponen Utama Sistem Kelistrikan",
+    "options": 4,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_comp_kelistrikan",
+    "previous": {
+      "linkSimulasi": "local-electro-hydraulic",
+      "simulators": [
+        {
+          "label": "HeavyTech Electro-Hydraulic Lab (Interaktif)",
+          "url": "local-electro-hydraulic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_special_tools",
+    "grade": "KELAS X",
+    "atp": "6.2",
+    "title": "Vernier Caliper",
+    "options": 6,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_special_tools",
+    "previous": {
+      "linkSimulasi": "local-vernier-caliper",
+      "simulators": [
+        {
+          "label": "HeavyTech Universal Precision Lab 3D (Vernier Caliper)",
+          "url": "local-vernier-caliper"
+        },
+        {
+          "label": "Jangka Sorong 0.02 mm (Eksternal)",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/vernier-002mm.html"
+        },
+        {
+          "label": "Jangka Sorong 0.05 mm (Eksternal)",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/vernier-caliper-005mm.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_vernier_caliper",
+    "grade": "KELAS X",
+    "atp": "6.3",
+    "title": "Micrometer",
+    "options": 3,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_vernier_caliper",
+    "previous": {
+      "linkSimulasi": "local-micrometer",
+      "simulators": [
+        {
+          "label": "HeavyTech Outside Micrometer Lab (Interaktif)",
+          "url": "local-micrometer"
+        },
+        {
+          "label": "Outside Micrometer 0.01 mm (Eksternal)",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/OUTSIDE%20CALIPER%200-25mm%200.01.html"
+        },
+        {
+          "label": "Outside Micrometer 0.001 mm (Eksternal)",
+          "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/OUTSIDE%20MICROMETER%200-25mm%200.001.html"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_pressure_gauge",
+    "grade": "KELAS X",
+    "atp": "7.1",
+    "title": "Prinsip Dasar Pengukuran dengan Multitester",
+    "options": 1,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pressure_gauge",
+    "previous": {
+      "linkSimulasi": "local-multimeter-master",
+      "simulators": [
+        {
+          "label": "HeavyTech Multimeter Master (Interaktif)",
+          "url": "local-multimeter-master"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_multitester",
+    "grade": "KELAS X",
+    "atp": "7.2",
+    "title": "Mengukur Tegangan, Arus, dan Hambatan",
+    "options": 1,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_multitester",
+    "previous": {
+      "linkSimulasi": "local-multimeter-master",
+      "simulators": [
+        {
+          "label": "HeavyTech Multimeter Master (Interaktif)",
+          "url": "local-multimeter-master"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_eng_basic",
+    "grade": "KELAS XI",
+    "atp": "3.1",
+    "title": "3.1 Dasar & Prinsip Kerja Diesel Engine",
+    "options": 7,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_basic",
+    "previous": {
+      "linkSimulasi": "local-diesel-engine-master",
+      "simulators": [
+        {
+          "label": "HeavyTech Diesel Engine Master 3D (Interaktif)",
+          "url": "local-diesel-engine-master"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_eng_comp",
+    "grade": "KELAS XI",
+    "atp": "3.2",
+    "title": "3.2 Komponen Utama Engine",
+    "options": 4,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_comp",
+    "previous": {
+      "linkSimulasi": "local-engine-comp-1",
+      "simulators": [
+        {
+          "label": "Komponen Engine 1 – Cylinder Head & Valve",
+          "url": "local-engine-comp-1"
+        },
+        {
+          "label": "Komponen Engine 2 – Cylinder Block & Crankshaft",
+          "url": "local-engine-comp-2"
+        },
+        {
+          "label": "Komponen Engine 3 – Camshaft, Piston & PTO",
+          "url": "local-engine-comp-3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_eng_cooling",
+    "grade": "KELAS XI",
+    "atp": "3.3",
+    "title": "3.3 Cooling System",
+    "options": 3,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_cooling",
+    "previous": {
+      "linkSimulasi": "local-cooling-system",
+      "simulators": [
+        {
+          "label": "HeavyTech Cooling System Virtual Lab (Interaktif)",
+          "url": "local-cooling-system"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_eng_lubrication",
+    "grade": "KELAS XI",
+    "atp": "3.4",
+    "title": "3.4 Lubricating System",
+    "options": 1,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_lubrication",
+    "previous": {
+      "linkSimulasi": "local-lubrication-system",
+      "simulators": [
+        {
+          "label": "HeavyTech Lubrication System Virtual Lab (Interaktif)",
+          "url": "local-lubrication-system"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_eng_fuel",
+    "grade": "KELAS XI",
+    "atp": "3.5",
+    "title": "3.5 Fuel System",
+    "options": 15,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_fuel",
+    "previous": {
+      "linkSimulasi": "local-fuel-system",
+      "simulators": [
+        {
+          "label": "HeavyTech Fuel Injection Virtual Lab (Interaktif)",
+          "url": "local-fuel-system"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_el_prinsip",
+    "grade": "KELAS XI",
+    "atp": "4.1",
+    "title": "4.1 Prinsip Dasar Kelistrikan",
+    "options": 12,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_prinsip",
+    "previous": {
+      "linkSimulasi": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html",
+      "simulators": [
+        {
+          "label": "PhET Circuit Construction Kit: DC (Interaktif)",
+          "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_en.html"
+        },
+        {
+          "label": "HeavyTech Interactive Electrical Lab (Interaktif)",
+          "url": "local-basic-electrical"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_el_electro",
+    "grade": "KELAS XI",
+    "atp": "4.2",
+    "title": "4.2 Komponen Dasar Elektronika",
+    "options": 9,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_electro",
+    "previous": {
+      "linkSimulasi": "local-electronic-components",
+      "simulators": [
+        {
+          "label": "HeavyTech Electronic Component Lab (Interaktif)",
+          "url": "local-electronic-components"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_el_starting",
+    "grade": "KELAS XI",
+    "atp": "4.4",
+    "title": "4.4 Starting System",
+    "options": 3,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_starting",
+    "previous": {
+      "linkSimulasi": "local-starting-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Starting System Virtual Lab (Interaktif)",
+          "url": "local-starting-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_pt_clutch",
+    "grade": "KELAS XI",
+    "atp": "6.1",
+    "title": "6.1 Clutch (Kopling)",
+    "options": 4,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_clutch",
+    "previous": {
+      "linkSimulasi": "local-main-clutch-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Main Clutch Virtual Lab (Interaktif)",
+          "url": "local-main-clutch-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_pt_transmission",
+    "grade": "KELAS XI",
+    "atp": "6.2",
+    "title": "6.2 Transmisi",
+    "options": 9,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_transmission",
+    "previous": {
+      "linkSimulasi": null,
+      "simulators": []
+    }
+  },
+  {
+    "id": "sub_pt_differential",
+    "grade": "KELAS XI",
+    "atp": "6.3",
+    "title": "6.3 Differential",
+    "options": 11,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_differential",
+    "previous": {
+      "linkSimulasi": "local-differential-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Differential Virtual Lab (3D Interaktif)",
+          "url": "local-differential-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_pt_steering_wheel",
+    "grade": "KELAS XI",
+    "atp": "6.4",
+    "title": "6.4 Steering System",
+    "options": 16,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_steering_wheel",
+    "previous": {
+      "linkSimulasi": "local-steering-valve",
+      "simulators": []
+    }
+  },
+  {
+    "id": "sub_pt_axle_shaft",
+    "grade": "KELAS XI",
+    "atp": "6.5",
+    "title": "6.5 Axle Shaft",
+    "options": 3,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_axle_shaft",
+    "previous": {
+      "linkSimulasi": null,
+      "simulators": []
+    }
+  },
+  {
+    "id": "sub_pt_brake",
+    "grade": "KELAS XI",
+    "atp": "6.7",
+    "title": "6.7 Brake System",
+    "options": 18,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_brake",
+    "previous": {
+      "linkSimulasi": "local-brake-system-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Brake System Wheel Machine Lab (Interaktif)",
+          "url": "local-brake-system-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_pt_wheel_tire",
+    "grade": "KELAS XI",
+    "atp": "6.8",
+    "title": "6.8 Wheel and Tire",
+    "options": 4,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_wheel_tire",
+    "previous": {
+      "linkSimulasi": null,
+      "simulators": []
+    }
+  },
+  {
+    "id": "sub_hyd_prinsip",
+    "grade": "KELAS XII",
+    "atp": "5.1",
+    "title": "5.1 Prinsip Dasar Sistem Hidrolik",
+    "options": 3,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_prinsip",
+    "previous": {
+      "linkSimulasi": "local-hydraulic-fundamentals-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Hydraulic Fundamentals Virtual Lab (3D Interaktif)",
+          "url": "local-hydraulic-fundamentals-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_hyd_pump",
+    "grade": "KELAS XII",
+    "atp": "5.3",
+    "title": "5.3 Hydraulic Pump",
+    "options": 7,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_pump",
+    "previous": {
+      "linkSimulasi": "local-hydraulic-pump-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Hydraulic Pump Virtual Lab (Interaktif)",
+          "url": "local-hydraulic-pump-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_hyd_valves",
+    "grade": "KELAS XII",
+    "atp": "5.4",
+    "title": "5.4 Control Valve",
+    "options": 5,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_valves",
+    "previous": {
+      "linkSimulasi": "local-control-valve-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Control Valve Virtual Lab (3D Interaktif)",
+          "url": "local-control-valve-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_hyd_motor",
+    "grade": "KELAS XII",
+    "atp": "5.5",
+    "title": "5.5 Hydraulic Motor",
+    "options": 1,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_motor",
+    "previous": {
+      "linkSimulasi": "local-hydraulic-motor-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Hydraulic Motor Virtual Lab (Interaktif)",
+          "url": "local-hydraulic-motor-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_hyd_cylinder",
+    "grade": "KELAS XII",
+    "atp": "5.6",
+    "title": "5.6 Hydraulic Cylinder",
+    "options": 2,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_cylinder",
+    "previous": {
+      "linkSimulasi": "local-hydraulic-cylinder-lab",
+      "simulators": [
+        {
+          "label": "HeavyTech Hydraulic Cylinder Virtual Lab (3D Interaktif)",
+          "url": "local-hydraulic-cylinder-lab"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_hyd_diagram",
+    "grade": "KELAS XII",
+    "atp": "5.7",
+    "title": "5.7 Diagram Sirkuit Hidrolik",
+    "options": 6,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_hyd_diagram",
+    "previous": {
+      "linkSimulasi": "https://miguelcr85.github.io/Hyd-Simu/",
+      "simulators": [
+        {
+          "label": "Hyd-Simu Hydraulic Circuit — Lanjut (Kelas XII)",
+          "url": "https://miguelcr85.github.io/Hyd-Simu/"
+        },
+        {
+          "label": "HeavyTech Electro-Hydraulic Lab (Interaktif)",
+          "url": "local-electro-hydraulic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_eng_cri",
+    "grade": "KELAS XII",
+    "atp": "3.7",
+    "title": "3.7 Common Rail Injection (CRI)",
+    "options": 5,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_eng_cri",
+    "previous": {
+      "linkSimulasi": null,
+      "simulators": []
+    }
+  },
+  {
+    "id": "sub_pt_torque",
+    "grade": "KELAS XII",
+    "atp": "6.11",
+    "title": "6.11 Torqflow Drive System",
+    "options": 2,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_pt_torque",
+    "previous": {
+      "linkSimulasi": "https://mechsimulator.com/tools/planetary-gear/",
+      "simulators": [
+        {
+          "label": "Simulasi Planetary Gear (MechSimulator)",
+          "url": "https://mechsimulator.com/tools/planetary-gear/"
+        },
+        {
+          "label": "Simulasi Gear Trains (MechSimulator)",
+          "url": "https://mechsimulator.com/tools/gear-trains/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_el_mekatronika",
+    "grade": "KELAS XII",
+    "atp": "4.6",
+    "title": "4.6 Sistem Kontrol Elektrik & Elektronik",
+    "options": 4,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_mekatronika",
+    "previous": {
+      "linkSimulasi": "local-electro-hydraulic",
+      "simulators": [
+        {
+          "label": "HeavyTech Electro-Hydraulic Lab (Interaktif)",
+          "url": "local-electro-hydraulic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_el_lightning",
+    "grade": "KELAS XII",
+    "atp": "4.9",
+    "title": "4.9 Sistem Penerangan (Lightning System)",
+    "options": 4,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_lightning",
+    "previous": {
+      "linkSimulasi": "local-electro-hydraulic",
+      "simulators": [
+        {
+          "label": "HeavyTech Electro-Hydraulic Lab (Interaktif)",
+          "url": "local-electro-hydraulic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sub_el_wiring_diagram",
+    "grade": "KELAS XII",
+    "atp": "4.10",
+    "title": "4.10 Electric Wiring Diagram",
+    "options": 3,
+    "url": "https://teknikalatberatmusake.github.io/tab-flash-learning/htvl-animation-library/?embed=1&topic=sub_el_wiring_diagram",
+    "previous": {
+      "linkSimulasi": "local-electro-hydraulic",
+      "simulators": [
+        {
+          "label": "HeavyTech Electro-Hydraulic Lab (Interaktif)",
+          "url": "local-electro-hydraulic"
+        }
+      ]
+    }
+  }
+]

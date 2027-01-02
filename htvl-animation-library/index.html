@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Animasi Teknik - HTVL</title>
+<link rel="stylesheet" href="./player.css?v=1">
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={autoplay:"on",unmuteOverlay:"hidden",allowScriptAccess:false,allowNetworking:"none",splashScreen:false,letterbox:"on",warnOnUnsupportedContent:true,logLevel:"error"};</script>
+<script src="../pc8-monitor/ruffle/ruffle.js" defer></script>
+<script src="./player.js?v=1" defer></script>
+</head>
+<body>
+<main id="app" aria-label="Animasi Teknik HTVL">
+  <header>
+    <div class="intro"><p class="eyebrow">ANIMASI TEKNIK HTVL</p><h1 id="heading">Menyiapkan materi...</h1></div>
+    <div class="tools">
+      <button type="button" id="reload" title="Ulangi animasi" disabled>Ulangi</button>
+      <button type="button" id="full" title="Layar penuh">Layar penuh</button>
+    </div>
+  </header>
+  <div id="catalog" hidden><label for="topicSelect">Pilih subbab</label><select id="topicSelect"></select></div>
+  <section id="selector" hidden aria-label="Pilihan animasi">
+    <div class="select-top"><span id="count">Pilihan animasi</span><select id="itemSelect" aria-label="Pilih animasi"></select></div>
+    <div id="buttons" class="options" role="group" aria-label="Animasi pada subbab ini"></div>
+  </section>
+  <section class="viewer" id="viewer" aria-label="Penampil animasi">
+    <div id="screen" class="screen" aria-live="off"></div>
+    <div class="overlay" id="overlay"><div><div class="spinner" id="spinner" aria-hidden="true"></div><p id="message">Memuat daftar animasi...</p><button id="retry" type="button" hidden>Coba lagi</button></div></div>
+  </section>
+  <footer>
+    <div><strong id="current">Animasi asli</strong><p id="status" role="status">Menyiapkan materi.</p></div>
+    <label class="source" id="source" title="Nama file sumber">Materi sumber</label>
+    <div class="nav"><button id="prev" type="button" disabled>‹ Sebelum</button><button id="next" type="button" disabled>Berikut ›</button></div>
+  </footer>
+</main>
+</body>
+</html>
