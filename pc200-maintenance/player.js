@@ -1,0 +1,26 @@
+(()=>{'use strict';
+ const root=new URL('./',location.href), q=new URLSearchParams(location.search), host=document.querySelector('#training'),stage=document.querySelector('#stage'),flash=document.querySelector('#flash'),loading=document.querySelector('#loading'),loadingText=document.querySelector('#loadingText'),retry=document.querySelector('#retry'),status=document.querySelector('#status'),videoPanel=document.querySelector('#videoPanel'),video=document.querySelector('#video'),videoStatus=document.querySelector('#videoStatus'),closeVideo=document.querySelector('#closeVideo'),reset=document.querySelector('#reset'),fullscreen=document.querySelector('#fullscreen');
+ if(q.get('embed')==='1')document.body.classList.add('embedded');
+ const mode=q.get('mode');if(mode==='p2h')document.querySelector('#heading').textContent='PC200-8 · Program Pemeriksaan Harian (P2H)';else if(mode==='periodic')document.querySelector('#heading').textContent='PC200-8 · Periodic Service';
+ const readyText=mode==='p2h'?'Siap. Pilih Program Pemeriksaan Harian pada menu asli.':mode==='periodic'?'Siap. Pilih Periodic Service pada menu asli.':'Siap. Pilih P2H, Periodic Service, atau When Required.';
+ const nativeFetch=window.fetch.bind(window);let current='',media=new Map(),run=0;
+ function hideVideo(){if(!current)return;current='';video.pause();video.removeAttribute('src');video.load();videoPanel.hidden=true;videoStatus.textContent='';status.textContent=readyText;}
+ function playFile(path,file){if(current===path)return;current=path;videoPanel.hidden=false;videoStatus.textContent='Memuat video pelatihan...';status.textContent='Memutar materi asli dalam pemutar web.';video.src=new URL('media/'+encodeURIComponent(file),root).href;video.load();video.play().catch(()=>{if(current===path)videoStatus.textContent='Tekan Play pada video untuk mulai.'});}
+ video.addEventListener('playing',()=>{if(current)videoStatus.textContent='Video pelatihan asli'});video.addEventListener('waiting',()=>{if(current)videoStatus.textContent='Menunggu data video...'});video.addEventListener('error',()=>{if(current)videoStatus.textContent='Video belum dapat dimuat. Tutup dan coba kembali.'});video.addEventListener('ended',()=>{if(current)videoStatus.textContent='Selesai · putar ulang atau pilih materi lain.'});closeVideo.addEventListener('click',hideVideo);
+ stage.addEventListener('pointerdown',e=>{if(!videoPanel.hidden&&!videoPanel.contains(e.target))hideVideo()},true);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!videoPanel.hidden)hideVideo()});
+ // The original AVM1 movie chooses its external FLV by filename. Keep all navigation
+ // and the unchanged original SWFs, but hand that exact lesson to the HTML5 player.
+ window.fetch=async function(input,init){let u;try{u=new URL(input instanceof Request?input.url:input,root)}catch{return nativeFetch(input,init)}
+  if(u.origin===root.origin&&u.pathname.startsWith(root.pathname)){
+   const path=decodeURIComponent(u.pathname.slice(root.pathname.length)),file=media.get(path.toLowerCase());
+   if(file){playFile(path,file);return new Response(new Uint8Array([70,76,86,1,5,0,0,0,9,0,0,0,0]),{status:200,headers:{'Content-Type':'video/x-flv','Cache-Control':'no-store'}});}
+  }
+  return nativeFetch(input,init);
+ };
+ async function boot(){const id=++run;hideVideo();reset.disabled=true;retry.hidden=true;loading.hidden=false;loading.classList.remove('error');loadingText.textContent='Memuat simulator asli...';status.textContent='Menyiapkan simulator…';flash.replaceChildren();try{
+  const res=await nativeFetch(new URL('media-map.json?v=1',root),{cache:'no-cache'});if(!res.ok)throw new Error('Daftar video tidak ditemukan');const rows=await res.json();media=new Map(rows.map(item=>[item.url.toLowerCase(),item.file]));
+  const runtime=window.RufflePlayer?.sources?.local??window.RufflePlayer?.newest?.();if(!runtime?.createPlayer)throw new Error('Ruffle belum dimuat');const p=runtime.createPlayer();flash.append(p);await p.ruffle().load({url:new URL('A-3.swf',root).href,base:root.href,autoplay:'on',unmuteOverlay:'hidden',allowScriptAccess:false,allowNetworking:'internal',letterbox:'on',splashScreen:false});
+  if(id!==run)return;loading.hidden=true;status.textContent=readyText;
+ }catch(e){if(id!==run)return;loading.classList.add('error');loadingText.textContent='Simulator belum dapat dimuat. Periksa koneksi internet.';retry.hidden=false;status.textContent='Gagal memuat simulator';console.error('[HTVL maintenance]',e)}finally{if(id===run)reset.disabled=false}}
+ reset.addEventListener('click',boot);retry.addEventListener('click',boot);fullscreen.addEventListener('click',async()=>{try{if(document.fullscreenElement||document.webkitFullscreenElement){await(document.exitFullscreen?.()||document.webkitExitFullscreen?.())}else if(host.requestFullscreen){await host.requestFullscreen()}else if(host.webkitRequestFullscreen){host.webkitRequestFullscreen()}else{status.textContent='Layar penuh tidak tersedia. Putar HP ke landscape.'}}catch(e){status.textContent='Putar perangkat ke landscape untuk tampilan lebih besar.'}});document.addEventListener('fullscreenchange',()=>{fullscreen.textContent=document.fullscreenElement?'Keluar layar penuh':'Layar penuh'});boot();
+})();
