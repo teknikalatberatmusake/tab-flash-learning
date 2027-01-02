@@ -7,5 +7,4 @@ Materi dan menu asli United Tractors (2012), digunakan dengan izin untuk pembela
 
 Parameter `mode` menyesuaikan judul dan panduan; siswa memilih menu P2H atau Periodic Service pada layar asli. Gunakan iframe responsif, izin `allow="fullscreen; autoplay"`, atribut `allowfullscreen`, dan tampilan landscape pada HP. Isi materi, interval service dan pilihan lainnya mengikuti program asli PC200-8; bukan simulasi PC130 khusus.
 
-
-Tiga video terbesar disimpan sebagai beberapa bagian biner yang disatukan menjadi MP4 asli di memori browser saat dipilih, tanpa perubahan durasi atau kompresi tambahan. Pemutaran bisa memerlukan waktu lebih lama untuk tiga video tersebut.
+Tiga video terbesar disimpan sebagai potongan biner yang digabungkan otomatis oleh browser sebelum diputar; 36 video lain langsung streaming. Total 39 video.
